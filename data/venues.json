@@ -1,66 +1,235 @@
 {
-  "generated": "2026-12-03T09:00:00-05:00",
+  "generated": "2026-12-01T17:00:00-05:00",
   "venues": [
     {
-      "slug": "sample-lakeside-park",
-      "name": "Sample Lakeside Park",
+      "slug": "clermont-city-hall",
+      "name": "Clermont City Hall & City Hall Park",
       "town": "Clermont",
       "region": "South Lake",
-      "address": "123 Example St, Clermont, FL 34711",
-      "website": "https://example.com/lakeside-park",
-      "events_url": "https://example.com/lakeside-park/events",
-      "type": "park",
-      "notes": "Fictional test venue."
+      "address": "685 W Montrose St, Clermont, FL 34711",
+      "website": "https://www.clermontfl.gov/",
+      "type": "civic",
+      "events_url": "https://www.clermontfl.gov/events"
     },
     {
-      "slug": "sample-community-library",
-      "name": "Sample Community Library",
-      "town": "Minneola",
+      "slug": "clermont-waterfront-park",
+      "name": "Waterfront Park",
+      "town": "Clermont",
       "region": "South Lake",
-      "address": "456 Example Ave, Minneola, FL 34715",
-      "website": "https://example.com/library",
-      "type": "library",
-      "notes": "Fictional test venue."
+      "address": "330 3rd St, Clermont, FL 34711",
+      "website": "https://www.clermontfl.gov/",
+      "type": "park"
     },
     {
-      "slug": "sample-plaza",
-      "name": "Sample Plaza",
-      "town": "Winter Garden",
-      "region": "West Orange",
-      "address": "789 Example Blvd, Winter Garden, FL 34787",
-      "website": "https://example.com/plaza",
-      "type": "other",
-      "notes": "Fictional test venue."
+      "slug": "victory-pointe",
+      "name": "Victory Pointe",
+      "town": "Clermont",
+      "region": "South Lake",
+      "address": "938 W Minneola Ave, Clermont, FL 34711",
+      "website": "https://www.clermontfl.gov/",
+      "type": "park"
     },
     {
-      "slug": "sample-theme-park",
-      "name": "Sample Theme Park",
-      "town": "Lake Buena Vista",
-      "region": "Orlando",
-      "address": "100 Example Pkwy, Lake Buena Vista, FL 32830",
-      "website": "https://example.com/theme-park",
-      "type": "theme-park",
-      "notes": "Fictional test venue."
-    },
-    {
-      "slug": "sample-performing-arts-hall",
-      "name": "Sample Performing Arts Hall",
-      "town": "Orlando",
-      "region": "Orlando",
-      "address": "200 Example Ave, Orlando, FL 32801",
-      "website": "https://example.com/arts-hall",
+      "slug": "clermont-performing-arts-center",
+      "name": "Clermont Performing Arts Center",
+      "town": "Clermont",
+      "region": "South Lake",
+      "address": "3700 S Hwy 27, Clermont, FL 34711",
+      "website": "https://clermontperformingarts.com/",
       "type": "theater",
-      "notes": "Fictional test venue."
+      "events_url": "https://clermontperformingarts.com/"
     },
     {
-      "slug": "sample-city-hall",
-      "name": "Sample City Hall",
+      "slug": "downtown-clermont-farmers-market",
+      "name": "Downtown Clermont Farmers Market",
+      "town": "Clermont",
+      "region": "South Lake",
+      "address": "752 W Montrose St, Clermont, FL 34711",
+      "website": "https://www.clermontdowntown.com/",
+      "type": "other",
+      "events_url": "https://www.clermontdowntown.com/events"
+    },
+    {
+      "slug": "lakeridge-winery",
+      "name": "Lakeridge Winery & Vineyards",
+      "town": "Clermont",
+      "region": "South Lake",
+      "address": "19239 US Hwy 27, Clermont, FL 34715",
+      "website": "https://www.lakeridgewinery.com/",
+      "type": "winery",
+      "events_url": "https://www.lakeridgewinery.com/Events/"
+    },
+    {
+      "slug": "lake-david-park",
+      "name": "Lake David Park",
       "town": "Groveland",
       "region": "South Lake",
-      "address": "300 Example Rd, Groveland, FL 34736",
-      "website": "https://example.com/city-hall",
+      "address": "450 S Lake Ave, Groveland, FL 34736",
+      "website": "https://www.groveland-fl.gov/",
+      "type": "park",
+      "events_url": "https://www.groveland-fl.gov/calendar.aspx?view=list"
+    },
+    {
+      "slug": "groveland-community-center",
+      "name": "E. L. Puryear Building / Veterans Park",
+      "town": "Groveland",
+      "region": "South Lake",
+      "address": "243 S Lake Ave, Groveland, FL 34736",
+      "website": "https://www.groveland-fl.gov/",
       "type": "civic",
-      "notes": "Fictional test venue."
+      "events_url": "https://www.groveland-fl.gov/calendar.aspx?view=list"
+    },
+    {
+      "slug": "cherry-lake-park",
+      "name": "Cherry Lake Park",
+      "town": "Groveland",
+      "region": "South Lake",
+      "address": "131 Wilson Lake Pkwy, Groveland, FL 34736",
+      "website": "https://www.groveland-fl.gov/",
+      "type": "park"
+    },
+    {
+      "slug": "winter-garden-city-hall",
+      "name": "Winter Garden City Hall",
+      "town": "Winter Garden",
+      "region": "West Orange",
+      "address": "300 W Plant St, Winter Garden, FL 34787",
+      "website": "https://www.cwgdn.com/",
+      "type": "civic",
+      "events_url": "https://www.cwgdn.com/calendar.aspx?view=list"
+    },
+    {
+      "slug": "winter-garden-downtown-pavilion",
+      "name": "Downtown Pavilion",
+      "town": "Winter Garden",
+      "region": "West Orange",
+      "address": "104 S Lakeview Ave, Winter Garden, FL 34787",
+      "website": "https://www.wintergardenfarmersmarket.com/",
+      "type": "other"
+    },
+    {
+      "slug": "garden-theatre",
+      "name": "Garden Theatre",
+      "town": "Winter Garden",
+      "region": "West Orange",
+      "address": "160 W Plant St, Winter Garden, FL 34787",
+      "website": "https://gardentheatre.org/",
+      "type": "theater"
+    },
+    {
+      "slug": "hamlin-town-center",
+      "name": "Hamlin Town Center",
+      "town": "Horizon West",
+      "region": "West Orange",
+      "address": "14111 Shoreside Way, Winter Garden, FL 34787",
+      "website": "https://hamlinfl.com/",
+      "type": "other",
+      "events_url": "https://hamlinfl.com/events/"
+    },
+    {
+      "slug": "home-state-brewing",
+      "name": "Home State Brewing Co.",
+      "town": "Horizon West",
+      "region": "West Orange",
+      "address": "16016 New Independence Pkwy, Winter Garden, FL 34787",
+      "website": "https://www.homestatebrew.com/",
+      "type": "brewery",
+      "events_url": "https://www.homestatebrew.com/calendar"
+    },
+    {
+      "slug": "cinepolis-hamlin",
+      "name": "Cinépolis Luxury Cinemas Hamlin",
+      "town": "Horizon West",
+      "region": "West Orange",
+      "address": "14111 Shoreside Way, Winter Garden, FL 34787",
+      "website": "https://www.cinepolisusa.com/hamlin/home",
+      "type": "theater"
+    },
+    {
+      "slug": "agave-bandido-hamlin",
+      "name": "Agave Bandido",
+      "town": "Horizon West",
+      "region": "West Orange",
+      "address": "5365 Hamlin Groves Trail, Winter Garden, FL 34787",
+      "website": "https://www.agavebandido.com/",
+      "type": "other"
+    },
+    {
+      "slug": "lake-eola-park",
+      "name": "Lake Eola Park",
+      "town": "Orlando",
+      "region": "Orlando",
+      "address": "512 E Washington St, Orlando, FL 32801",
+      "website": "https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park",
+      "type": "park",
+      "events_url": "https://www.orlando.gov/Events"
+    },
+    {
+      "slug": "lake-nona-town-center",
+      "name": "Lake Nona Town Center",
+      "town": "Lake Nona",
+      "region": "Orlando",
+      "address": "Lake Nona Town Center, Orlando, FL 32827",
+      "website": "https://lakenona.com/",
+      "type": "other",
+      "events_url": "https://lakenona.com/events/"
+    },
+    {
+      "slug": "magic-kingdom",
+      "name": "Magic Kingdom Park",
+      "town": "Lake Buena Vista",
+      "region": "Orlando",
+      "address": "1180 Seven Seas Dr, Lake Buena Vista, FL 32830",
+      "website": "https://disneyworld.disney.go.com/destinations/magic-kingdom/",
+      "type": "theme-park"
+    },
+    {
+      "slug": "epcot",
+      "name": "EPCOT",
+      "town": "Lake Buena Vista",
+      "region": "Orlando",
+      "address": "200 Epcot Center Dr, Lake Buena Vista, FL 32821",
+      "website": "https://disneyworld.disney.go.com/destinations/epcot/",
+      "type": "theme-park"
+    },
+    {
+      "slug": "hollywood-studios",
+      "name": "Disney's Hollywood Studios",
+      "town": "Lake Buena Vista",
+      "region": "Orlando",
+      "address": "351 S Studio Dr, Lake Buena Vista, FL 32830",
+      "website": "https://disneyworld.disney.go.com/destinations/hollywood-studios/",
+      "type": "theme-park"
+    },
+    {
+      "slug": "walt-disney-world",
+      "name": "Walt Disney World Resort",
+      "town": "Lake Buena Vista",
+      "region": "Orlando",
+      "address": "Walt Disney World Resort, Lake Buena Vista, FL 32830",
+      "website": "https://disneyworld.disney.go.com/",
+      "type": "theme-park",
+      "events_url": "https://disneyworld.disney.go.com/events-tours/calendar/"
+    },
+    {
+      "slug": "universal-orlando",
+      "name": "Universal Orlando Resort",
+      "town": "Orlando",
+      "region": "Orlando",
+      "address": "6000 Universal Blvd, Orlando, FL 32819",
+      "website": "https://www.universalorlando.com/",
+      "type": "theme-park",
+      "events_url": "https://www.universalorlando.com/web/en/us/things-to-do/whats-happening"
+    },
+    {
+      "slug": "seaworld-orlando",
+      "name": "SeaWorld Orlando",
+      "town": "Orlando",
+      "region": "Orlando",
+      "address": "7007 Sea World Dr, Orlando, FL 32821",
+      "website": "https://seaworld.com/orlando/",
+      "type": "theme-park",
+      "events_url": "https://seaworld.com/orlando/events/"
     }
   ]
 }
