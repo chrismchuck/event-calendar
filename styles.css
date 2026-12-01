@@ -24,6 +24,7 @@
   --heart: #d6336c;
   --focus: #1a73e8;
   --shadow: 0 1px 2px rgba(10,60,70,.06), 0 3px 10px rgba(10,60,70,.06);
+  --display: 'Fraunces', 'Cooper Black', 'Georgia', serif;
   --radius: 14px;
   --tabs-h: 62px;
   --safe-b: env(safe-area-inset-bottom, 0px);
@@ -346,3 +347,47 @@ main { max-width: 860px; margin: 0 auto; padding: 12px 14px 20px; outline: none;
 @media (min-width: 640px) {
   .mini { flex-basis: 260px; }
 }
+
+/* ==========================================================
+   Retro display type (Fraunces, soft and heavy: a 70s Florida
+   postcard feel). Body text stays the phone's system font.
+   ========================================================== */
+.site-name, h1, .section-head h2, .day-head h2, .weekend h2, .signup h2, .talk h3, .cal-head h2, .display {
+  font-family: var(--display);
+  font-weight: 900;
+  font-variation-settings: "SOFT" 100;
+  letter-spacing: -.005em;
+}
+.site-name { font-style: italic; font-size: 1.35rem; }
+h1 { color: var(--brand); }
+.day-head h2 { font-weight: 800; font-size: 1.12rem; }
+
+/* ---------- Running day strip ---------- */
+.daystrip { margin: 2px 0 6px; }
+.strip-head { display: flex; align-items: baseline; gap: 10px; margin: 2px 0 8px; }
+.strip-head h2 { margin: 0; font-size: 1.55rem; font-style: italic; color: var(--brand); }
+.strip-head .muted { font-weight: 600; font-size: .9rem; }
+.strip-row { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 8px; scroll-snap-type: x proximity; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.strip-row::-webkit-scrollbar { display: none; }
+.daycard {
+  flex: 0 0 66px; scroll-snap-align: start; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; gap: 1px;
+  padding: 8px 4px 7px; border-radius: 16px;
+  border: 2px solid var(--brand-soft); background: var(--surface); color: var(--text); font: inherit;
+}
+.daycard.wkend { border-color: #ffe08a; }
+.dc-dow { font-size: .7rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.dc-num { font-family: var(--display); font-weight: 900; font-style: italic; font-variation-settings: "SOFT" 100; font-size: 1.75rem; line-height: 1.05; color: var(--brand); }
+.dc-count { font-size: .82rem; font-weight: 600; }
+.dc-wx { font-size: .74rem; font-weight: 700; color: var(--accent); min-height: 1em; }
+.daycard.on { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+.daycard.on .dc-dow, .daycard.on .dc-num, .daycard.on .dc-wx { color: var(--brand-ink); }
+
+/* ---------- Icon chips ---------- */
+.chip { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; padding: 7px 13px; }
+.chip .ico { width: 17px; height: 17px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.chip.q { background: var(--brand-soft); border-color: transparent; color: var(--brand); }
+.chip.q[aria-pressed="true"], .chip[aria-pressed="true"] { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); }
+.chip:not(.q) { color: var(--text); }
+.chip:not(.q) .ico { color: var(--brand); }
+.chip[aria-pressed="true"] .ico { color: inherit; }

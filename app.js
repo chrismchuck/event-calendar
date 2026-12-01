@@ -49,7 +49,7 @@
   };
 
   function emptyFilters() {
-    return { region: [], town: [], cat: '', date: '', free: false, kids: false, q: '', venue: '' };
+    return { region: [], town: [], cat: '', date: '', free: false, kids: false, night: false, outdoor: false, q: '', venue: '' };
   }
 
   /* ---------- Small helpers ---------- */
@@ -164,6 +164,14 @@
     var v = S.venueBySlug[ev.venue_slug];
     return !!(v && v.type === 'theme-park');
   }
+  var hourFmt = new Intl.DateTimeFormat('en-US', { timeZone: TZ, hour: 'numeric', hourCycle: 'h23' });
+  function isDateNight(ev) {
+    if (ev.tags.indexOf('date-night') !== -1) return true;
+    if (ev.allDay || ev.multi) return false;
+    var h = parseInt(hourFmt.format(new Date(ev.startMs)), 10);
+    return h >= 17 && ['Music', 'Food & Drink', 'Arts & Theater', 'Nightlife'].indexOf(ev.category) !== -1;
+  }
+  function isOutdoor(ev) { return ev.category === 'Outdoors & Fitness' || ev.tags.indexOf('outdoor') !== -1; }
   function isKids(ev) { return ev.category === 'Family & Kids' || ev.tags.indexOf('kids') !== -1; }
 
   /* ---------- Filters <-> URL ---------- */
@@ -183,6 +191,8 @@
     f.date = /^(today|weekend|week|\d{4}-\d{2}-\d{2})$/.test(d) ? d : '';
     f.free = qs.get('free') === '1';
     f.kids = qs.get('kids') === '1';
+    f.night = qs.get('night') === '1';
+    f.outdoor = qs.get('outdoor') === '1';
     f.q = (qs.get('q') || '').slice(0, 80);
     f.venue = slugOk(qs.get('venue')) ? qs.get('venue') : '';
     return { path: path || 'events', filters: f };
@@ -196,6 +206,8 @@
     if (f.date) add('date', f.date);
     if (f.free) add('free', '1');
     if (f.kids) add('kids', '1');
+    if (f.night) add('night', '1');
+    if (f.outdoor) add('outdoor', '1');
     if (f.q) add('q', f.q);
     if (f.venue) add('venue', f.venue);
     return p.join('&');
@@ -206,7 +218,7 @@
     if (location.hash !== url) history.replaceState(null, '', url);
   }
   function activeFilterCount(f) {
-    return f.region.length + f.town.length + (f.cat ? 1 : 0) + (f.date ? 1 : 0) + (f.free ? 1 : 0) + (f.kids ? 1 : 0) + (f.q ? 1 : 0) + (f.venue ? 1 : 0);
+    return f.region.length + f.town.length + (f.cat ? 1 : 0) + (f.date ? 1 : 0) + (f.free ? 1 : 0) + (f.kids ? 1 : 0) + (f.night ? 1 : 0) + (f.outdoor ? 1 : 0) + (f.q ? 1 : 0) + (f.venue ? 1 : 0);
   }
 
   function applyFilters(list, f, opts) {
@@ -221,6 +233,8 @@
       if (f.cat && !opts.lockCat && ev.category !== f.cat) return false;
       if (f.free && !ev.isFree) return false;
       if (f.kids && !isKids(ev)) return false;
+      if (f.night && !isDateNight(ev)) return false;
+      if (f.outdoor && !isOutdoor(ev)) return false;
       if (f.venue && ev.venue_slug !== f.venue) return false;
       if (win && !(ev.startKey <= win[1] && ev.endKey >= win[0])) return false;
       if (q) {
@@ -340,41 +354,87 @@
   }
 
   /* ---------- Filter bar ---------- */
+  var ICON = {
+    weekend: '<path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/>',
+    kids: '<circle cx="12" cy="5" r="2.2"/><path d="M12 8v7M7 10.5l5-1.5 5 1.5M9 21l3-6 3 6"/>',
+    night: '<path d="M8 3h8l-1 6a3 3 0 0 1-6 0zM12 12v8M8.5 21h7"/>',
+    free: '<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/>',
+    outdoor: '<path d="M12 21V10M12 10c-1-4-5-5-8-4 3 0 5 2 6 4M12 10c1-4 5-5 8-4-3 0-5 2-6 4M12 10c-3-2-6-1-7 1M12 10c3-2 6-1 7 1M5 21h14"/>',
+    music: '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
+    food: '<path d="M7 3v18M4 3v5a3 3 0 0 0 6 0V3M17 21V3c-2 1-3 4-3 7h3"/>',
+    arts: '<path d="M12 3l2.6 5.6 6 .6-4.5 4 1.3 6L12 16.3 6.6 19.2l1.3-6-4.5-4 6-.6z"/>',
+    holiday: '<path d="M4 10h16v11H4zM2 7h20v3H2zM12 7v14M12 7c-2-4-6-4-6-1s4 1 6 1c2 0 6 2 6-1s-4-3-6 1"/>',
+    market: '<path d="M3 9l2-5h14l2 5M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM5 13v8h14v-8"/>',
+    library: '<path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/>',
+    pin: '<path d="M12 21s-6-6.2-6-11a6 6 0 0 1 12 0c0 4.8-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/>'
+  };
+  function icon(name) { return '<svg viewBox="0 0 24 24" aria-hidden="true" class="ico">' + (ICON[name] || '') + '</svg>'; }
+
   function filterBarHTML(tab) {
     var f = S.filters;
-    var chip = function (key, val, label, pressed) {
-      return '<button type="button" class="chip" data-f="' + key + '" data-v="' + esc(val) + '" aria-pressed="' + (pressed ? 'true' : 'false') + '">' + esc(label) + '</button>';
+    var chip = function (key, val, label, pressed, ico, cls) {
+      return '<button type="button" class="chip' + (cls ? ' ' + cls : '') + '" data-f="' + key + '" data-v="' + esc(val) + '" aria-pressed="' + (pressed ? 'true' : 'false') + '">' + (ico ? icon(ico) : '') + '<span>' + esc(label) + '</span></button>';
     };
-    var quick = chip('date', 'today', 'Today', f.date === 'today') +
-      chip('date', 'weekend', 'This Weekend', f.date === 'weekend') +
-      chip('date', 'week', 'Next 7 Days', f.date === 'week') +
-      chip('free', '1', 'Free', f.free) +
-      chip('kids', '1', 'Kids', f.kids);
-    var regions = REGIONS.map(function (r) { return chip('region', r, r, f.region.indexOf(r) !== -1); }).join('');
+    var cal = tab === 'calendar';
+    var quick = (cal ? '' : chip('date', 'weekend', 'This Weekend', f.date === 'weekend', 'weekend', 'q')) +
+      chip('kids', '1', 'Kids & family', f.kids, 'kids', 'q') +
+      chip('night', '1', 'Date night', f.night, 'night', 'q') +
+      chip('free', '1', 'Free', f.free, 'free', 'q') +
+      chip('outdoor', '1', 'Outdoors', f.outdoor, 'outdoor', 'q');
+    var showCat = tab === 'events' || tab === 'calendar';
+    var catChips = showCat ? [['Music', 'Live music', 'music'], ['Food & Drink', 'Food & drink', 'food'], ['Arts & Theater', 'Arts & theater', 'arts'],
+      ['Festivals & Markets', 'Markets & festivals', 'market'], ['Holiday', 'Holiday', 'holiday'], ['Library & Classes', 'Library', 'library']]
+      .map(function (c) { return chip('cat', c[0], c[1], f.cat === c[0], c[2]); }).join('') : '';
+    var regions = REGIONS.map(function (r) { return chip('region', r, r, f.region.indexOf(r) !== -1, 'pin'); }).join('');
     var townList = TOWNS.filter(function (t) { return !f.region.length || f.region.indexOf(TOWN_REGION[t]) !== -1; });
     var towns = townList.map(function (t) { return chip('town', t, t, f.town.indexOf(t) !== -1); }).join('');
-    var showCat = tab === 'events' || tab === 'calendar';
     var cats = '<option value="">All categories</option>' + CATEGORIES.map(function (c) {
       return '<option' + (c === f.cat ? ' selected' : '') + '>' + esc(c) + '</option>';
     }).join('');
     var picked = /^\d{4}-/.test(f.date) ? f.date : '';
-    var openMore = f.town.length || (showCat && f.cat) || picked;
+    var openMore = f.town.length || (showCat && f.cat && !catChips.match('data-v="' + esc(f.cat) + '"'));
     return '' +
       '<div class="filters" role="search">' +
         '<div class="search-row"><label class="visually-hidden" for="q">Search events</label>' +
         '<input type="search" id="q" placeholder="Search events, venues, towns" value="' + esc(f.q) + '" autocomplete="off" enterkeyhint="search"></div>' +
-        (tab !== 'calendar' ? '<div class="chip-row" role="group" aria-label="When and who">' + quick + '</div>' :
-          '<div class="chip-row" role="group" aria-label="Who">' + chip('free', '1', 'Free', f.free) + chip('kids', '1', 'Kids', f.kids) + '</div>') +
-        '<div class="chip-row" role="group" aria-label="Region">' + regions + '</div>' +
-        '<details class="filter-more"' + (openMore ? ' open' : '') + '><summary>Town' + (showCat ? ', category' : '') + (tab !== 'calendar' ? ' &amp; date' : '') + ' ▾</summary>' +
+        '<div class="chip-row" role="group" aria-label="Quick filters">' + quick + '</div>' +
+        '<div class="chip-row" role="group" aria-label="Category and region">' + catChips + regions + '</div>' +
+        '<details class="filter-more"' + (openMore ? ' open' : '') + '><summary>More: towns' + (showCat ? ', all categories' : '') + (cal ? '' : ', pick a date') + ' ▾</summary>' +
           '<div class="chip-row" role="group" aria-label="Town">' + towns + '</div>' +
           '<div class="filter-grid">' +
             (showCat ? '<label>Category<select id="f-cat">' + cats + '</select></label>' : '') +
-            (tab !== 'calendar' ? '<label>Pick a date<input type="date" id="f-date" value="' + esc(picked) + '"></label>' : '') +
+            (cal ? '' : '<label>Pick a date<input type="date" id="f-date" value="' + esc(picked) + '"></label>') +
           '</div>' +
         '</details>' +
         '<p class="filter-summary" id="f-summary"></p>' +
       '</div>';
+  }
+
+  /* ---------- Running day strip ---------- */
+  function tabOpts(tab) {
+    if (tab === 'music') return { base: function (ev) { return ev.category === 'Music'; }, lockCat: true };
+    if (tab === 'disney') return { base: isDisney, lockCat: true };
+    return {};
+  }
+  function stripHTML() { return '<section class="daystrip" id="daystrip" aria-label="Pick a day"></section>'; }
+  function renderStrip() {
+    var el = $('#daystrip'); if (!el) return;
+    var o = tabOpts(S.route);
+    var list = applyFilters(S.events, S.filters, { ignoreDate: true, base: o.base, lockCat: o.lockCat });
+    var t = todayKey(), html = '', sel = S.filters.date;
+    for (var i = 0; i < 14; i++) {
+      var k = addDays(t, i), c = 0;
+      for (var j = 0; j < list.length; j++) if (list[j].startKey <= k && list[j].endKey >= k) c++;
+      var d = keyDate(k);
+      var dow = i === 0 ? 'Today' : DOW[d.getUTCDay()];
+      var on = sel === k || (i === 0 && sel === 'today');
+      html += '<button type="button" class="daycard' + (on ? ' on' : '') + (d.getUTCDay() === 0 || d.getUTCDay() === 6 ? ' wkend' : '') + '" data-f="date" data-v="' + k + '" aria-pressed="' + on + '" aria-label="' + esc(fmtDayLong(k) + ': ' + c + ' event' + (c === 1 ? '' : 's')) + '">' +
+        '<span class="dc-dow">' + esc(dow) + '</span><span class="dc-num">' + d.getUTCDate() + '</span>' +
+        '<span class="dc-count">' + c + '</span><span class="dc-wx" data-wxt="' + k + '">' + esc(S.weather[k] ? S.weather[k].temp + '°' : '') + '</span></button>';
+    }
+    el.innerHTML = '<div class="strip-head"><h2 class="display">Every day</h2><span class="muted">' + list.length + ' coming up</span></div><div class="strip-row">' + html + '</div>';
+    var onEl = $('.daycard.on', el);
+    if (onEl && onEl.scrollIntoView) { var row = $('.strip-row', el); row.scrollLeft = Math.max(0, onEl.offsetLeft - 16); }
   }
 
   function updateSummary(count, noun) {
@@ -425,7 +485,7 @@
 
   /* ---------- Views ---------- */
   function viewEvents() {
-    var html = filterBarHTML('events');
+    var html = stripHTML() + filterBarHTML('events');
     var noFilters = activeFilterCount(S.filters) === 0;
     if (noFilters) html += weekendHTML();
     html += '<div id="results"></div>';
@@ -456,7 +516,7 @@
   }
 
   function viewMusic() {
-    var html = '<h1 class="visually-hidden">Live music</h1>' + filterBarHTML('music');
+    var html = '<h1 class="visually-hidden">Live music</h1>' + stripHTML() + filterBarHTML('music');
     // Top music venues as chips
     var counts = {};
     S.events.forEach(function (ev) { if (ev.category === 'Music' && !isOver(ev) && ev.venue_slug) counts[ev.venue_slug] = (counts[ev.venue_slug] || 0) + 1; });
@@ -483,7 +543,7 @@
   function viewDisney() {
     var html = '<h1>Disney &amp; Theme Parks</h1>' +
       '<p class="muted">Seasonal festivals, after-hours parties, Disney Springs, runDisney and passholder happenings, plus the big seasonal events at Universal and SeaWorld. Always confirm dates and tickets on the park\'s own site.</p>' +
-      filterBarHTML('disney') + '<div id="results"></div>';
+      stripHTML() + filterBarHTML('disney') + '<div id="results"></div>';
     var links = (S.config.theme_park_links || []).filter(function (l) { return l && safeUrl(l.url); });
     if (links.length) {
       html += '<section class="panel"><h2>Official planning links</h2><ul class="list">' + links.map(function (l) {
@@ -732,6 +792,7 @@
     var view = $('#view');
     view.innerHTML = result.html;
     if (result.after) result.after();
+    renderStrip();
     document.title = (result.title ? result.title + ' | ' : '') + (S.config.site_name || document.title);
     if (!opts.keepScroll) window.scrollTo(0, 0);
     track('pageview');
@@ -742,6 +803,7 @@
     var r = S.route;
     var wk = $('.weekend');
     if (wk && activeFilterCount(S.filters)) wk.remove();
+    renderStrip();
     if (r === 'calendar') renderCalendar();
     else if (r === 'weekly-specials') route({ keepScroll: true });
     else if (VIEWS[r] && FILTER_TABS[r]) {
@@ -913,12 +975,16 @@
       } else if (k === 'date') f.date = f.date === v ? '' : v;
       else if (k === 'free') f.free = !f.free;
       else if (k === 'kids') f.kids = !f.kids;
+      else if (k === 'night') f.night = !f.night;
+      else if (k === 'outdoor') f.outdoor = !f.outdoor;
+      else if (k === 'cat') f.cat = f.cat === v ? '' : v;
       else if (k === 'venue') f.venue = f.venue === v ? '' : v;
       if (S.route === 'weekly-specials') { writeUrl(); route({ keepScroll: true }); return; }
       refreshFilterBar();
       if (k === 'venue') $all('[data-f="venue"]').forEach(function (b) { b.setAttribute('aria-pressed', S.filters.venue === b.getAttribute('data-v')); });
       rerenderResults();
       var again = $('[data-f="' + k + '"][data-v="' + cssEsc(v) + '"]');
+      if (t.classList.contains('daycard')) again = $('#daystrip [data-v="' + cssEsc(v) + '"]');
       if (again) again.focus();
       return;
     }
@@ -1021,7 +1087,10 @@
       })
       .catch(function () { /* weather is optional; stay quiet */ });
   }
-  function paintWeather() { $all('[data-wx]').forEach(function (el) { el.textContent = wxText(el.getAttribute('data-wx')); }); }
+  function paintWeather() {
+    $all('[data-wx]').forEach(function (el) { el.textContent = wxText(el.getAttribute('data-wx')); });
+    $all('[data-wxt]').forEach(function (el) { var w = S.weather[el.getAttribute('data-wxt')]; el.textContent = w ? w.temp + '°' : ''; });
+  }
 
   /* ---------- Analytics (GoatCounter, live site only) ---------- */
   function analyticsOn() {

@@ -3,7 +3,7 @@
      Thursday update shows right away; falls back to the last copy offline.
    - Everything else on this site: cache first, refreshed in the background.
    Bump CACHE_VERSION only when you change HTML/CSS/JS/icons (not for data). */
-var CACHE_VERSION = 'v2';
+var CACHE_VERSION = 'v3';
 var CACHE = 'guide-' + CACHE_VERSION;
 var SHELL = [
   './',
@@ -49,6 +49,16 @@ self.addEventListener('fetch', function (e) {
   var req = e.request;
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
+  // Google Fonts: keep a copy so the retro font works offline too
+  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
+    e.respondWith(caches.match(req).then(function (hit) {
+      return hit || fetch(req).then(function (res) {
+        if (res && (res.ok || res.type === 'opaque')) { var c2 = res.clone(); caches.open(CACHE).then(function (c) { c.put(req, c2); }); }
+        return res;
+      });
+    }));
+    return;
+  }
   if (url.origin !== self.location.origin) return; // weather, analytics, maps: straight to network
 
   if (isData(url)) {
