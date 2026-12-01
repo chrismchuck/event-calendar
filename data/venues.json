@@ -1,0 +1,66 @@
+{
+  "generated": "2026-12-03T09:00:00-05:00",
+  "venues": [
+    {
+      "slug": "sample-lakeside-park",
+      "name": "Sample Lakeside Park",
+      "town": "Clermont",
+      "region": "South Lake",
+      "address": "123 Example St, Clermont, FL 34711",
+      "website": "https://example.com/lakeside-park",
+      "events_url": "https://example.com/lakeside-park/events",
+      "type": "park",
+      "notes": "Fictional test venue."
+    },
+    {
+      "slug": "sample-community-library",
+      "name": "Sample Community Library",
+      "town": "Minneola",
+      "region": "South Lake",
+      "address": "456 Example Ave, Minneola, FL 34715",
+      "website": "https://example.com/library",
+      "type": "library",
+      "notes": "Fictional test venue."
+    },
+    {
+      "slug": "sample-plaza",
+      "name": "Sample Plaza",
+      "town": "Winter Garden",
+      "region": "West Orange",
+      "address": "789 Example Blvd, Winter Garden, FL 34787",
+      "website": "https://example.com/plaza",
+      "type": "other",
+      "notes": "Fictional test venue."
+    },
+    {
+      "slug": "sample-theme-park",
+      "name": "Sample Theme Park",
+      "town": "Lake Buena Vista",
+      "region": "Orlando",
+      "address": "100 Example Pkwy, Lake Buena Vista, FL 32830",
+      "website": "https://example.com/theme-park",
+      "type": "theme-park",
+      "notes": "Fictional test venue."
+    },
+    {
+      "slug": "sample-performing-arts-hall",
+      "name": "Sample Performing Arts Hall",
+      "town": "Orlando",
+      "region": "Orlando",
+      "address": "200 Example Ave, Orlando, FL 32801",
+      "website": "https://example.com/arts-hall",
+      "type": "theater",
+      "notes": "Fictional test venue."
+    },
+    {
+      "slug": "sample-city-hall",
+      "name": "Sample City Hall",
+      "town": "Groveland",
+      "region": "South Lake",
+      "address": "300 Example Rd, Groveland, FL 34736",
+      "website": "https://example.com/city-hall",
+      "type": "civic",
+      "notes": "Fictional test venue."
+    }
+  ]
+}

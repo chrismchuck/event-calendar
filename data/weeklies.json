@@ -1,0 +1,23 @@
+{
+  "generated": "2026-12-03T09:00:00-05:00",
+  "weeklies": [
+    {
+      "id": "sample-trivia-tuesday",
+      "title": "SAMPLE — Trivia Tuesday",
+      "day_of_week": "Tue",
+      "start_time": "19:00",
+      "end_time": "21:00",
+      "town": "Clermont",
+      "region": "South Lake",
+      "venue_name": "Sample Lakeside Park",
+      "venue_slug": "sample-lakeside-park",
+      "category": "Nightlife",
+      "price": "Free to play",
+      "is_free": true,
+      "source_url": "https://example.com/sample-trivia",
+      "active": true,
+      "notes": "Fictional test special. Teams of up to six.",
+      "last_verified": "2026-12-03"
+    }
+  ]
+}

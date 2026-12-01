@@ -1,0 +1,68 @@
+{
+  "site_name": "Event Calendar",
+  "short_name": "Events",
+  "towns_line": "Clermont · Minneola · Winter Garden · Horizon West · Hamlin · Windermere · Orlando",
+  "tagline": "Everything happening in South Lake, West Orange and nearby Orlando, updated every Thursday.",
+  "agent_name": "Chris Chuck",
+  "agent_title": "Realtor",
+  "headshot": "img/headshot-placeholder.svg",
+  "headshot_alt": "Chris Chuck, Realtor",
+  "logo": "",
+  "phone": "[PLACEHOLDER: phone number]",
+  "email": "chrischuck@kw.com",
+  "website_url": "[PLACEHOLDER: website / KW agent page URL]",
+  "facebook_url": "[PLACEHOLDER: Facebook URL]",
+  "podcast_url": "https://www.youtube.com/@theagent2agent",
+  "podcast_name": "Agent 2 Agent podcast",
+  "bio": "[PLACEHOLDER: short bio — 2 or 3 sentences about you, your family and why you love South Lake.]",
+  "mailchimp_form_action": "[PLACEHOLDER: Mailchimp form action URL]",
+  "mailchimp_honeypot_name": "",
+  "mailchimp_signup_url": "[PLACEHOLDER: Mailchimp signup URL]",
+  "footer": {
+    "brokerage_line": "Chris Chuck, Realtor® | Keller Williams Elite Partners III Realty, 1200 Oakley Seaver Drive, Suite 206, Clermont, FL 34711, [PLACEHOLDER: office phone]. Each Keller Williams office is independently owned and operated.",
+    "equal_housing_text": "Equal Housing Opportunity.",
+    "equal_housing_logo": "",
+    "license_line": "[PLACEHOLDER: Florida license number, if Chris or his broker requires it]",
+    "events_disclaimer": "Event details come from public sources and can change. Please check the event's own page before you go. Not affiliated with the venues or organizers listed."
+  },
+  "weather": {
+    "enabled": true,
+    "lat": 28.5494,
+    "lng": -81.7729
+  },
+  "analytics": {
+    "goatcounter_code": "",
+    "live_hostnames": []
+  },
+  "lets_talk_after": 8,
+  "theme_park_links": [
+    {
+      "label": "Walt Disney World seasonal events calendar",
+      "url": "https://disneyworld.disney.go.com/events-tours/calendar/"
+    },
+    {
+      "label": "Disney Parks Blog (Walt Disney World)",
+      "url": "https://disneyparksblog.com/walt-disney-world/"
+    },
+    {
+      "label": "Disney Springs events",
+      "url": "https://www.disneysprings.com/calendar/"
+    },
+    {
+      "label": "runDisney race weekends",
+      "url": "https://disneyworld.disney.go.com/events-tours/rundisney-events/"
+    },
+    {
+      "label": "Annual Passholder perks & offers",
+      "url": "https://disneyworld.disney.go.com/passholder-program/experiences-perks-offers/"
+    },
+    {
+      "label": "Universal Orlando: what's happening",
+      "url": "https://www.universalorlando.com/web/en/us/things-to-do/whats-happening"
+    },
+    {
+      "label": "SeaWorld Orlando event schedule",
+      "url": "https://seaworld.com/orlando/events/"
+    }
+  ]
+}
