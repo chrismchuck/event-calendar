@@ -106,7 +106,7 @@ p { margin: 0 0 .7em; }
 
 /* ---------- Header ---------- */
 .top {
-  background: linear-gradient(120deg, #0a6e78 0%, #075a7c 100%);
+  background: linear-gradient(115deg, #0a6e78 0%, #0e8fa3 40%, #2a9fd4 74%, #f0a04b 114%);
   border-bottom: 4px solid var(--sun);
   color: #ffffff;
   padding: calc(env(safe-area-inset-top, 0px) + 10px) 14px 8px;
@@ -187,7 +187,7 @@ main { max-width: 860px; margin: 0 auto; padding: 12px 14px 20px; outline: none;
 
 /* ---------- Weekend highlight ---------- */
 .weekend {
-  background: linear-gradient(135deg, var(--brand-soft) 0%, #fff1c9 55%, var(--accent-soft) 100%);
+  background: linear-gradient(135deg, #b9ece6 0%, #fff0b3 52%, #ffcdb0 100%);
   border-radius: var(--radius); padding: 14px; margin: 6px 0 12px;
 }
 .weekend h2 { margin-bottom: 4px; }
@@ -363,7 +363,7 @@ main { max-width: 860px; margin: 0 auto; padding: 12px 14px 20px; outline: none;
 }
 .site-name { font-style: italic; font-size: clamp(1.6rem, 6vw, 2.6rem); line-height: 1.05; }
 h1 { color: var(--brand); }
-.day-head h2 { font-weight: 800; font-size: 1.12rem; }
+.day-head h2 { font-weight: 800; font-size: 1.12rem; color: var(--accent); }
 
 /* ---------- Running day strip ---------- */
 .daystrip { margin: 2px 0 6px; }
