@@ -33,45 +33,46 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0b1820;
-    --surface: #12232d;
-    --surface-2: #183039;
-    --text: #e9f2f3;
-    --muted: #a3b8bc;
-    --line: #23404a;
-    --brand: #5fd0d3;
-    --brand-2: #0b4a5e;
-    --brand-ink: #062027;
-    --brand-soft: #143b42;
-    --accent: #ff9a6b;
-    --accent-soft: #3a2519;
+    /* Florida dusk: twilight indigo, sand text, glowing turquoise, coral and sunshine */
+    --bg: #171a33;
+    --surface: #222746;
+    --surface-2: #2a2f55;
+    --text: #fbf1de;
+    --muted: #c9bfcf;
+    --line: #393e68;
+    --brand: #4fd8cf;
+    --brand-2: #0a6e78;
+    --brand-ink: #10202a;
+    --brand-soft: #1d4a57;
+    --accent: #ff8a65;
+    --accent-soft: #4b2a3c;
     --sun: #ffc93c;
-    --free: #7fdc9b;
-    --free-soft: #173322;
+    --free: #8be3a3;
+    --free-soft: #1f3d36;
     --heart: #ff7aa2;
-    --focus: #8ab4f8;
+    --focus: #ffd56b;
     --shadow: none;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0b1820;
-  --surface: #12232d;
-  --surface-2: #183039;
-  --text: #e9f2f3;
-  --muted: #a3b8bc;
-  --line: #23404a;
-  --brand: #5fd0d3;
-  --brand-2: #0b4a5e;
-  --brand-ink: #062027;
-  --brand-soft: #143b42;
-  --accent: #ff9a6b;
-  --accent-soft: #3a2519;
+  --bg: #171a33;
+  --surface: #222746;
+  --surface-2: #2a2f55;
+  --text: #fbf1de;
+  --muted: #c9bfcf;
+  --line: #393e68;
+  --brand: #4fd8cf;
+  --brand-2: #0a6e78;
+  --brand-ink: #10202a;
+  --brand-soft: #1d4a57;
+  --accent: #ff8a65;
+  --accent-soft: #4b2a3c;
   --sun: #ffc93c;
-  --free: #7fdc9b;
-  --free-soft: #173322;
+  --free: #8be3a3;
+  --free-soft: #1f3d36;
   --heart: #ff7aa2;
-  --focus: #8ab4f8;
+  --focus: #ffd56b;
   --shadow: none;
   color-scheme: dark;
 }
@@ -168,11 +169,13 @@ main { max-width: 860px; margin: 0 auto; padding: 12px 14px 20px; outline: none;
 .linkish { background: none; border: 0; padding: 0; font: inherit; color: var(--brand); text-decoration: underline; cursor: pointer; }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .weekend { background: linear-gradient(135deg, #143b42, #2b2a1a 55%, #3a2519); }
-  :root:not([data-theme="light"]) .top { background: linear-gradient(120deg, #0b4a5e, #08364a); }
+  :root:not([data-theme="light"]) .weekend { background: linear-gradient(135deg, #1d4a57 0%, #4a2f5c 55%, #7a3a33 100%); }
+  :root:not([data-theme="light"]) .top { background: linear-gradient(115deg, #0a6e78 0%, #1f4f7c 42%, #5b3470 78%, #a8443a 110%); }
 }
-:root[data-theme="dark"] .weekend { background: linear-gradient(135deg, #143b42, #2b2a1a 55%, #3a2519); }
-:root[data-theme="dark"] .top { background: linear-gradient(120deg, #0b4a5e, #08364a); }
+:root[data-theme="dark"] .weekend { background: linear-gradient(135deg, #1d4a57 0%, #4a2f5c 55%, #7a3a33 100%); }
+:root[data-theme="dark"] .day-head h2 { color: var(--sun); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .day-head h2 { color: var(--sun); } }
+:root[data-theme="dark"] .top { background: linear-gradient(115deg, #0a6e78 0%, #1f4f7c 42%, #5b3470 78%, #a8443a 110%); }
 
 /* ---------- Day headers ---------- */
 .day-head {
