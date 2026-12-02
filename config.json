@@ -15,9 +15,9 @@
   "podcast_url": "https://www.youtube.com/@theagent2agent",
   "podcast_name": "Agent 2 Agent podcast",
   "bio": "[PLACEHOLDER: short bio — 2 or 3 sentences about you, your family and why you love South Lake.]",
-  "mailchimp_form_action": "[PLACEHOLDER: Mailchimp form action URL]",
+  "mailchimp_form_action": "",
   "mailchimp_honeypot_name": "",
-  "mailchimp_signup_url": "[PLACEHOLDER: Mailchimp signup URL]",
+  "mailchimp_signup_url": "https://eepurl.com/gRVsMj",
   "footer": {
     "brokerage_line": "Chris Chuck, Realtor® | Keller Williams Elite Partners III Realty, 1200 Oakley Seaver Drive, Suite 206, Clermont, FL 34711, 321-527-5111. Each Keller Williams office is independently owned and operated.",
     "equal_housing_text": "Equal Housing Opportunity.",
