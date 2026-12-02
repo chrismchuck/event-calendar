@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T17:00:00-05:00",
+  "generated": "2026-12-01T22:30:00-05:00",
   "range_start": "2026-12-03",
   "range_end": "2026-12-13",
   "weekend_note": "Big holiday weekend: Clermont and Winter Garden both light their trees Friday night, then both cities parade Saturday at 10 a.m. Lake Eola's free Snowfall starts Saturday at dusk.",
@@ -743,7 +743,7 @@
     },
     {
       "id": "2026-12-12-ocoee-jolly-jamboree",
-      "title": "Ocoee Jolly Jamboree",
+      "title": "Ocoee Jolly Jamboree & Tree Lighting",
       "start": "2026-12-12T13:00:00-05:00",
       "end": "2026-12-12T19:00:00-05:00",
       "all_day": false,
@@ -756,9 +756,9 @@
         "kids",
         "outdoor"
       ],
-      "price": "See city page",
-      "is_free": false,
-      "description": "Ocoee's downtown holiday afternoon-into-evening celebration.",
+      "price": "Free",
+      "is_free": true,
+      "description": "Downtown Ocoee's free holiday afternoon has a kids' zone, special guests and the city's tree lighting.",
       "source_name": "City of Ocoee",
       "source_url": "https://www.ocoee.org/Calendar.aspx?EID=7278&month=12&year=2026&day=1&calType=0",
       "featured": false,
@@ -987,6 +987,97 @@
       "source_url": "https://seaworld.com/orlando/events/",
       "featured": false,
       "last_verified": "2026-12-01"
+    },
+    {
+      "all_day": false,
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "featured": false,
+      "last_verified": "2026-12-01",
+      "id": "2026-12-05-oakland-santas-lane",
+      "title": "Santa's Lane in Oakland",
+      "start": "2026-12-05T13:00:00-05:00",
+      "end": "2026-12-05T17:00:00-05:00",
+      "town": "Oakland",
+      "region": "West Orange",
+      "venue_name": "Oakland Town Center",
+      "venue_slug": "oakland-town-center",
+      "address": "126 Petris Ave, Oakland, FL 34760",
+      "category": "Holiday",
+      "price": "Free (no admission listed)",
+      "is_free": true,
+      "description": "Oakland's small-town Christmas afternoon at the Town Center: visit Santa and his helpers, hand over wish lists, and shop festive vendors. Follow signs for event parking.",
+      "source_name": "Town of Oakland",
+      "source_url": "https://oaklandfl.gov/Calendar.aspx?EID=4172&month=12&year=2026&day=1&calType=0"
+    },
+    {
+      "all_day": false,
+      "tags": [],
+      "featured": false,
+      "last_verified": "2026-12-01",
+      "id": "2026-12-08-oakland-town-commission",
+      "title": "Oakland Town Commission Meeting",
+      "start": "2026-12-08T19:00:00-05:00",
+      "end": "2026-12-08T21:00:00-05:00",
+      "town": "Oakland",
+      "region": "West Orange",
+      "venue_name": "Oakland Meeting Hall",
+      "venue_slug": "oakland-meeting-hall",
+      "address": "221 N Arrington St, Oakland, FL 34760",
+      "category": "Civic",
+      "price": "Free",
+      "is_free": true,
+      "description": "Regular Town Commission meeting. Agendas are posted on the town's site.",
+      "source_name": "Town of Oakland",
+      "source_url": "https://oaklandfl.gov/Calendar.aspx?EID=4122&month=12&year=2026&day=1&calType=0"
+    },
+    {
+      "all_day": true,
+      "tags": [
+        "kids"
+      ],
+      "featured": false,
+      "last_verified": "2026-12-01",
+      "id": "2026-ocoee-operation-santa",
+      "title": "Operation Santa with Ocoee Fire Department",
+      "start": "2026-12-03T00:00:00-05:00",
+      "end": "2026-12-11T00:00:00-05:00",
+      "town": "Ocoee",
+      "region": "West Orange",
+      "venue_name": "Neighborhoods citywide",
+      "address": "Ocoee, FL 34761",
+      "category": "Holiday",
+      "price": "Free",
+      "is_free": true,
+      "description": "Ocoee firefighters bring Santa through town on three evenings: Dec. 3 (6 to 8:30 p.m.), Dec. 8 and Dec. 10 (5:30 to 8:30 p.m.). Check the city calendar for routes.",
+      "source_name": "City of Ocoee",
+      "source_url": "https://www.ocoee.org/Calendar.aspx?EID=7383&month=12&year=2026&day=1&calType=0"
+    },
+    {
+      "all_day": false,
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "featured": false,
+      "last_verified": "2026-12-01",
+      "id": "2026-12-04-orlando-tree-lighting-lake-eola",
+      "title": "City of Orlando Tree Lighting at Lake Eola",
+      "start": "2026-12-04T17:30:00-05:00",
+      "end": "2026-12-04T21:30:00-05:00",
+      "town": "Orlando",
+      "region": "Orlando",
+      "venue_name": "Lake Eola Park (Washington Plaza)",
+      "venue_slug": "lake-eola-park",
+      "address": "195 N Rosalind Ave, Orlando, FL 32801",
+      "category": "Holiday",
+      "price": "Free",
+      "is_free": true,
+      "description": "Music starts at the Lake Eola Amphitheater at 5:30 p.m., and the main stage show at 7 p.m. builds to the lighting of the city's Christmas tree.",
+      "source_name": "City of Orlando",
+      "source_url": "https://www.orlando.gov/Events/2022-Tree-Lighting-Celebration"
     }
   ]
 }
