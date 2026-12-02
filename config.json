@@ -8,10 +8,10 @@
   "headshot": "img/headshot-placeholder.svg",
   "headshot_alt": "Chris Chuck, Realtor",
   "logo": "",
-  "phone": "[PLACEHOLDER: phone number]",
+  "phone": "407-419-0078",
   "email": "chrischuck@kw.com",
-  "website_url": "[PLACEHOLDER: website / KW agent page URL]",
-  "facebook_url": "[PLACEHOLDER: Facebook URL]",
+  "website_url": "https://chrischuck.kw.com/",
+  "facebook_url": "https://www.facebook.com/ChrisChuckRealtor/",
   "podcast_url": "https://www.youtube.com/@theagent2agent",
   "podcast_name": "Agent 2 Agent podcast",
   "bio": "[PLACEHOLDER: short bio — 2 or 3 sentences about you, your family and why you love South Lake.]",
@@ -22,7 +22,7 @@
     "brokerage_line": "Chris Chuck, Realtor® | Keller Williams Elite Partners III Realty, 1200 Oakley Seaver Drive, Suite 206, Clermont, FL 34711, [PLACEHOLDER: office phone]. Each Keller Williams office is independently owned and operated.",
     "equal_housing_text": "Equal Housing Opportunity.",
     "equal_housing_logo": "",
-    "license_line": "[PLACEHOLDER: Florida license number, if Chris or his broker requires it]",
+    "license_line": "Florida Real Estate Sales Associate, License #SL3374803",
     "events_disclaimer": "Event details come from public sources and can change. Please check the event's own page before you go. Not affiliated with the venues or organizers listed."
   },
   "weather": {
