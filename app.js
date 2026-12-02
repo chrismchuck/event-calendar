@@ -19,12 +19,13 @@
     'Montverde': 'South Lake', 'Lake Louisa': 'South Lake',
     'Winter Garden': 'West Orange', 'Windermere': 'West Orange', 'Ocoee': 'West Orange',
     'Oakland': 'West Orange', 'Horizon West': 'West Orange', 'Gotha': 'West Orange',
-    'Dr. Phillips': 'Orlando', 'Orlando': 'Orlando', 'Lake Nona': 'Orlando', 'Lake Buena Vista': 'Orlando'
+    'Dr. Phillips': 'Orlando', 'Orlando': 'Orlando', 'Lake Nona': 'Orlando', 'Lake Buena Vista': 'Orlando',
+    'Kissimmee': 'Orlando', 'Winter Haven': 'Orlando'
   };
   var TOWNS = Object.keys(TOWN_REGION);
   var CATEGORIES = ['Music', 'Family & Kids', 'Food & Drink', 'Festivals & Markets', 'Arts & Theater',
-    'Outdoors & Fitness', 'Holiday', 'Library & Classes', 'Civic', 'Nightlife', 'Disney & Theme Parks', 'Other'];
-  var DISNEY_CAT = 'Disney & Theme Parks';
+    'Outdoors & Fitness', 'Holiday', 'Library & Classes', 'Civic', 'Nightlife', 'Theme Parks', 'Other'];
+  var DISNEY_CAT = 'Theme Parks';
   var DOW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   var DOW_LONG = { Sun: 'Sunday', Mon: 'Monday', Tue: 'Tuesday', Wed: 'Wednesday', Thu: 'Thursday', Fri: 'Friday', Sat: 'Saturday' };
   var FILTER_TABS = { events: 1, calendar: 1, music: 1, disney: 1 };
@@ -160,7 +161,7 @@
     return ev.endMs < Date.now();
   }
   function isDisney(ev) {
-    if (ev.category === DISNEY_CAT) return true;
+    if (ev.category === DISNEY_CAT || ev.category === 'Disney & Theme Parks') return true;
     var v = S.venueBySlug[ev.venue_slug];
     return !!(v && v.type === 'theme-park');
   }
@@ -541,8 +542,8 @@
   }
 
   function viewDisney() {
-    var html = '<h1>Disney &amp; Theme Parks</h1>' +
-      '<p class="muted">Seasonal festivals, after-hours parties, Disney Springs, runDisney and passholder happenings, plus the big seasonal events at Universal and SeaWorld. Always confirm dates and tickets on the park\'s own site.</p>' +
+    var html = '<h1>Central Florida Theme Parks</h1>' +
+      '<p class="muted">Seasonal festivals, after-hours parties and special events at Walt Disney World, Universal Orlando, SeaWorld, LEGOLAND Florida, Gatorland, Fun Spot and more. Always confirm dates and tickets on the park\'s own site.</p>' +
       stripHTML() + filterBarHTML('disney') + '<div id="results"></div>';
     var links = (S.config.theme_park_links || []).filter(function (l) { return l && safeUrl(l.url); });
     if (links.length) {

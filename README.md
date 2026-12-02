@@ -1,6 +1,6 @@
 # Clermont-area weekly event guide
 
-A free "what's happening this week" guide for South Lake, West Orange and nearby Orlando (plus Disney & theme parks), by Chris Chuck, Realtor.
+A free "what's happening this week" guide for South Lake, West Orange and nearby Orlando (plus Central Florida theme parks), by Chris Chuck, Realtor.
 
 Plain HTML, CSS and JavaScript. No framework, no build step. Hosted free on GitHub Pages.
 

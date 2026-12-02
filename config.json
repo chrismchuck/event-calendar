@@ -63,6 +63,18 @@
     {
       "label": "SeaWorld Orlando event schedule",
       "url": "https://seaworld.com/orlando/events/"
+    },
+    {
+      "label": "LEGOLAND Florida Resort",
+      "url": "https://www.legoland.com/florida/"
+    },
+    {
+      "label": "Gatorland events",
+      "url": "https://www.gatorland.com/plan-your-visit/events/"
+    },
+    {
+      "label": "Fun Spot America (Orlando & Kissimmee)",
+      "url": "https://fun-spot.com/"
     }
   ]
 }

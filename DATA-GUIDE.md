@@ -16,9 +16,9 @@ All times are Eastern, ISO 8601 with offset: `-05:00` in winter (EST), `-04:00` 
 |---|---|
 | South Lake | Clermont, Minneola, Groveland, Montverde, Lake Louisa |
 | West Orange | Winter Garden, Windermere, Ocoee, Oakland, Horizon West (Hamlin Town Center is a venue here), Gotha |
-| Orlando | Orlando, Dr. Phillips, Lake Nona, Lake Buena Vista (Walt Disney World, Disney Springs and other theme-park addresses) |
+| Orlando | Orlando, Dr. Phillips, Lake Nona, Lake Buena Vista (Walt Disney World, Disney Springs), Kissimmee, Winter Haven (LEGOLAND Florida). Use these for theme-park addresses. |
 
-**Categories:** Music, Family & Kids, Food & Drink, Festivals & Markets, Arts & Theater, Outdoors & Fitness, Holiday, Library & Classes, Civic, Nightlife, Disney & Theme Parks, Other
+**Categories:** Music, Family & Kids, Food & Drink, Festivals & Markets, Arts & Theater, Outdoors & Fitness, Holiday, Library & Classes, Civic, Nightlife, Theme Parks, Other
 
 **Venue types:** park, brewery, winery, library, theater, civic, theme-park, other
 
@@ -57,7 +57,7 @@ All times are Eastern, ISO 8601 with offset: `-05:00` in winter (EST), `-04:00` 
 
 **How multi-day items display:** anything spanning more than one day (EPCOT festivals, holiday light shows, Christmas party nights, etc.) is shown once under "Running now & seasonal" on the Disney tab, and once under "Also running this week" at the bottom of Events, instead of repeating every day. Single dated events are grouped by day.
 
-**Disney & Theme Parks tab** shows events with category `Disney & Theme Parks` **or** at any venue with `"type": "theme-park"`. For party nights that happen on specific dates (e.g. Mickey's Very Merry Christmas Party), either add one multi-day entry for the season with the date list in the description, or add the individual nights in the next 10 days as separate events.
+**Theme Parks tab** shows events with category `Theme Parks` **or** at any venue with `"type": "theme-park"`. For party nights that happen on specific dates (e.g. Mickey's Very Merry Christmas Party), either add one multi-day entry for the season with the date list in the description, or add the individual nights in the next 10 days as separate events.
 
 ## weeklies.json
 
@@ -82,7 +82,7 @@ Don't use a slug that matches a site page name: `events`, `calendar`, `music`, `
 ## Weekly workflow (every Thursday morning)
 
 1. Pull events for the next 10 days (Thursday through the following Sunday) from the sources below. Tag each with the right town and region.
-2. **Disney & theme parks:** don't scrape every park page. Keep a curated seasonal list (EPCOT festivals, after-hours parties, Disney Springs highlights, runDisney weekends, current passholder items). Confirm dates on official Walt Disney World event pages and the Disney Parks Blog. Add only items on sale or currently running. Universal Orlando and SeaWorld: major seasonal events only.
+2. **Theme parks (all of Central Florida):** don't scrape every park page. Keep a curated seasonal list (EPCOT festivals, after-hours parties, Disney Springs highlights, runDisney weekends, current passholder items). Confirm dates on official Walt Disney World event pages and the Disney Parks Blog. Add only items on sale or currently running. Then do the same for Universal Orlando (incl. Epic Universe and Volcano Bay), SeaWorld/Aquatica/Discovery Cove, LEGOLAND Florida (Winter Haven), Gatorland and Fun Spot America (Orlando and Kissimmee): seasonal and special events only, confirmed on each park's official site.
 3. Remove events that have ended (keep multi-day events until their last day).
 4. De-duplicate (same title, venue and date). Prefer the official organizer's page as `source_url`.
 5. Write fresh 1–2 sentence descriptions.
@@ -132,7 +132,7 @@ Don't use a slug that matches a site page name: `events`, `calendar`, `music`, `
 - Visit Orlando events: https://www.visitorlando.com/events/
 - Lake Nona (signature events only): https://lakenona.com/events/
 
-**Disney & theme parks**
+**Theme parks (Central Florida)**
 - WDW seasonal events calendar: https://disneyworld.disney.go.com/events-tours/calendar/
 - Mickey's Very Merry Christmas Party: https://disneyworld.disney.go.com/events-tours/mickeys-very-merry-christmas-party/
 - Mickey's Not-So-Scary Halloween Party: https://disneyworld.disney.go.com/events-tours/magic-kingdom/mickeys-not-so-scary-halloween-party/
@@ -146,5 +146,8 @@ Don't use a slug that matches a site page name: `events`, `calendar`, `music`, `
 - Disney Parks Blog (WDW): https://disneyparksblog.com/walt-disney-world/
 - SeaWorld Orlando events: https://seaworld.com/orlando/events/
 - Universal Orlando what's happening: https://www.universalorlando.com/web/en/us/things-to-do/whats-happening (queue; confirm in a browser)
+- LEGOLAND Florida: https://www.legoland.com/florida/ (event guides on its blog: https://www.legoland.com/florida/blog/)
+- Gatorland events: https://www.gatorland.com/plan-your-visit/events/
+- Fun Spot America (Orlando & Kissimmee): https://fun-spot.com/
 
 **Not verified yet (confirm before using):** a standalone Waterfront Park events page; The Station (750 W. DeSoto St.) public calendar; Plant Street Market / Crooked Can Brewing pages.

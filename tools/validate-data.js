@@ -12,10 +12,10 @@ const root = path.join(__dirname, '..');
 const TOWN_REGION = {
   'Clermont': 'South Lake', 'Minneola': 'South Lake', 'Groveland': 'South Lake', 'Montverde': 'South Lake', 'Lake Louisa': 'South Lake',
   'Winter Garden': 'West Orange', 'Windermere': 'West Orange', 'Ocoee': 'West Orange', 'Oakland': 'West Orange', 'Horizon West': 'West Orange', 'Gotha': 'West Orange',
-  'Dr. Phillips': 'Orlando', 'Orlando': 'Orlando', 'Lake Nona': 'Orlando', 'Lake Buena Vista': 'Orlando'
+  'Dr. Phillips': 'Orlando', 'Orlando': 'Orlando', 'Lake Nona': 'Orlando', 'Lake Buena Vista': 'Orlando', 'Kissimmee': 'Orlando', 'Winter Haven': 'Orlando'
 };
 const CATEGORIES = ['Music', 'Family & Kids', 'Food & Drink', 'Festivals & Markets', 'Arts & Theater', 'Outdoors & Fitness',
-  'Holiday', 'Library & Classes', 'Civic', 'Nightlife', 'Disney & Theme Parks', 'Other'];
+  'Holiday', 'Library & Classes', 'Civic', 'Nightlife', 'Theme Parks', 'Other'];
 const VENUE_TYPES = ['park', 'brewery', 'winery', 'library', 'theater', 'civic', 'theme-park', 'other'];
 const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 const ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?(-0[45]:00)$/;

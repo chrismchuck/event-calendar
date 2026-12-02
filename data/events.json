@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T22:30:00-05:00",
+  "generated": "2026-12-01T22:55:00-05:00",
   "range_start": "2026-12-03",
   "range_end": "2026-12-13",
   "weekend_note": "Big holiday weekend: Clermont and Winter Garden both light their trees Friday night, then both cities parade Saturday at 10 a.m. Lake Eola's free Snowfall starts Saturday at dusk.",
@@ -864,7 +864,7 @@
       "venue_name": "EPCOT",
       "venue_slug": "epcot",
       "address": "200 Epcot Center Dr, Lake Buena Vista, FL 32821",
-      "category": "Disney & Theme Parks",
+      "category": "Theme Parks",
       "tags": [
         "kids"
       ],
@@ -887,7 +887,7 @@
       "venue_name": "Magic Kingdom Park",
       "venue_slug": "magic-kingdom",
       "address": "1180 Seven Seas Dr, Lake Buena Vista, FL 32830",
-      "category": "Disney & Theme Parks",
+      "category": "Theme Parks",
       "tags": [
         "kids"
       ],
@@ -910,7 +910,7 @@
       "venue_name": "Disney's Hollywood Studios",
       "venue_slug": "hollywood-studios",
       "address": "351 S Studio Dr, Lake Buena Vista, FL 32830",
-      "category": "Disney & Theme Parks",
+      "category": "Theme Parks",
       "price": "Separate ticket (about $194–$199 in Dec.)",
       "is_free": false,
       "description": "Hollywood Studios' ticketed holiday nights, 7:30 p.m. to 12:30 a.m., with Muppets-hosted shows and short waits. December nights: 5, 7, 12, 14, 19, 21 and 23, plus Jan. 3 and 5.",
@@ -930,7 +930,7 @@
       "venue_name": "Walt Disney World Resort",
       "venue_slug": "walt-disney-world",
       "address": "Walt Disney World Resort, Lake Buena Vista, FL 32830",
-      "category": "Disney & Theme Parks",
+      "category": "Theme Parks",
       "tags": [
         "kids"
       ],
@@ -953,7 +953,7 @@
       "venue_name": "Universal Orlando Resort",
       "venue_slug": "universal-orlando",
       "address": "6000 Universal Blvd, Orlando, FL 32819",
-      "category": "Disney & Theme Parks",
+      "category": "Theme Parks",
       "tags": [
         "kids"
       ],
@@ -976,7 +976,7 @@
       "venue_name": "SeaWorld Orlando",
       "venue_slug": "seaworld-orlando",
       "address": "7007 Sea World Dr, Orlando, FL 32821",
-      "category": "Disney & Theme Parks",
+      "category": "Theme Parks",
       "tags": [
         "kids"
       ],
@@ -1078,6 +1078,53 @@
       "description": "Music starts at the Lake Eola Amphitheater at 5:30 p.m., and the main stage show at 7 p.m. builds to the lighting of the city's Christmas tree.",
       "source_name": "City of Orlando",
       "source_url": "https://www.orlando.gov/Events/2022-Tree-Lighting-Celebration"
+    },
+    {
+      "id": "2026-legoland-christmas-bricktacular",
+      "title": "LEGOLAND Christmas Bricktacular",
+      "start": "2026-11-21T00:00:00-05:00",
+      "end": "2027-01-04T00:00:00-05:00",
+      "all_day": true,
+      "town": "Winter Haven",
+      "region": "Orlando",
+      "venue_name": "LEGOLAND Florida Resort",
+      "venue_slug": "legoland-florida",
+      "address": "1 Legoland Way, Winter Haven, FL 33884",
+      "category": "Theme Parks",
+      "tags": [
+        "kids"
+      ],
+      "price": "Included with park admission",
+      "is_free": false,
+      "description": "LEGOLAND's holiday season on select dates through Jan. 3, with brick-built holiday displays, seasonal shows and a Christmas drone show on certain nights. It's about an hour south of Clermont, a good pick for younger kids.",
+      "source_name": "LEGOLAND Florida",
+      "source_url": "https://www.legoland.com/florida/blog/holidays-at-legoland/",
+      "featured": false,
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "2026-gatorland-holiday-ho-ho-ho-down",
+      "title": "Gatorland Holiday Ho, Ho, Ho-Down",
+      "start": "2026-12-05T00:00:00-05:00",
+      "end": "2026-12-21T00:00:00-05:00",
+      "all_day": true,
+      "town": "Orlando",
+      "region": "Orlando",
+      "venue_name": "Gatorland",
+      "venue_slug": "gatorland",
+      "address": "14501 S Orange Blossom Trail, Orlando, FL 32837",
+      "category": "Theme Parks",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "Included with park admission",
+      "is_free": false,
+      "description": "Gatorland's swampy holiday weekends, with Gator Claus, Krampus Croc and the Florida Skunk Ape. Event days are Dec. 5–6, 12–13 and 19–20.",
+      "source_name": "Gatorland",
+      "source_url": "https://www.gatorland.com/plan-your-visit/events/",
+      "featured": false,
+      "last_verified": "2026-12-01"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T22:30:00-05:00",
+  "generated": "2026-12-01T22:55:00-05:00",
   "venues": [
     {
       "slug": "clermont-city-hall",
@@ -249,6 +249,25 @@
       "address": "221 N Arrington St, Oakland, FL 34760",
       "website": "https://www.oaklandfl.gov/",
       "type": "civic"
+    },
+    {
+      "slug": "legoland-florida",
+      "name": "LEGOLAND Florida Resort",
+      "town": "Winter Haven",
+      "region": "Orlando",
+      "address": "1 Legoland Way, Winter Haven, FL 33884",
+      "website": "https://www.legoland.com/florida/",
+      "type": "theme-park"
+    },
+    {
+      "slug": "gatorland",
+      "name": "Gatorland",
+      "town": "Orlando",
+      "region": "Orlando",
+      "address": "14501 S Orange Blossom Trail, Orlando, FL 32837",
+      "website": "https://www.gatorland.com/",
+      "events_url": "https://www.gatorland.com/plan-your-visit/events/",
+      "type": "theme-park"
     }
   ]
 }
