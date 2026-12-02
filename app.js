@@ -350,8 +350,10 @@
         '<button class="btn btn-accent" type="submit">Sign me up</button></form>' +
         '<p class="placeholder-note">Placeholder: add your Mailchimp form action URL or signup URL in config.json.</p>';
     }
-    return '<section class="signup" aria-labelledby="signup-h"><h2 id="signup-h">Get the weekend picks every Thursday</h2>' +
-      '<p class="muted small">One short email a week. Unsubscribe any time.</p>' + body + '</section>';
+    var head = isPH(c.signup_heading) ? 'Get my monthly newsletter' : c.signup_heading;
+    var sub = isPH(c.signup_subtext) ? 'Once a month, straight to your inbox. Unsubscribe any time.' : c.signup_subtext;
+    return '<section class="signup" aria-labelledby="signup-h"><h2 id="signup-h">' + esc(head) + '</h2>' +
+      '<p class="muted small">' + esc(sub) + '</p>' + body + '</section>';
   }
 
   /* ---------- Filter bar ---------- */
