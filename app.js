@@ -488,8 +488,8 @@
 
   /* ---------- Views ---------- */
   function viewEvents() {
-    var html = stripHTML() + filterBarHTML('events');
     var noFilters = activeFilterCount(S.filters) === 0;
+    var html = (noFilters ? tipHTML() : '') + stripHTML() + filterBarHTML('events');
     if (noFilters) html += weekendHTML();
     html += '<div id="results"></div>';
     html += signupHTML();
@@ -503,6 +503,15 @@
     updateSummary(list.length, 'event');
   }
 
+  function firstName() { return String(S.config.agent_name || '').trim().split(/\s+/)[0] || ''; }
+  function tipHTML() {
+    var tip = S.meta.local_tip;
+    if (!tip || typeof tip !== 'string') return '';
+    var who = firstName();
+    var img = S.config.headshot && !isPH(S.config.headshot) ? S.config.headshot : 'img/headshot-placeholder.svg';
+    return '<section class="local-tip" aria-label="Local tip"><img src="' + esc(img) + '" alt="" width="52" height="52">' +
+      '<div><span class="lbl">Local tip' + (who ? ' from ' + esc(who) : '') + '</span><p>' + esc(tip) + '</p></div></section>';
+  }
   function weekendHTML() {
     var w = weekendRange();
     var feat = S.events.filter(function (ev) { return ev.featured === true && !isOver(ev) && ev.startKey <= w[1] && ev.endKey >= w[0]; })
@@ -513,7 +522,9 @@
       return '<a class="mini" href="#' + esc(ev.id) + '"><span class="m">' + esc(whenText(ev)) + '</span>' +
         '<span class="t">' + esc(ev.title) + '</span><span class="m">' + esc([ev.venue_name, ev.town].filter(Boolean).join(' · ')) + '</span></a>';
     }).join('');
-    return '<section class="weekend" aria-labelledby="wk-h"><h2 id="wk-h">This Weekend</h2>' +
+    var who = firstName();
+    var title = S.config.picks_title || (who ? who + '\u2019s Picks' : 'This Weekend');
+    return '<section class="weekend" aria-labelledby="wk-h"><span class="kicker">This weekend</span><h2 id="wk-h">' + esc(title) + '</h2>' +
       (note ? '<p class="note">' + esc(note) + '</p>' : '') +
       (minis ? '<div class="hscroll">' + minis + '</div>' : '') + '</section>';
   }
@@ -1123,7 +1134,7 @@
   /* ---------- Install prompt ---------- */
   function setupInstall() {
     var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
-    if (standalone || store('installSeen')) return;
+    if (standalone) return;
     var box = $('#install'), go = $('#install-go');
     var show = function (text, withButton) {
       if (store('installSeen')) return;
@@ -1132,6 +1143,26 @@
       box.hidden = false;
     };
     var hide = function () { box.hidden = true; store('installSeen', true); };
+    var hb = $('#install-btn');
+    if (hb) {
+      hb.hidden = false;
+      hb.addEventListener('click', function () {
+        track('install-button');
+        if (S.deferredInstall) {
+          S.deferredInstall.prompt();
+          S.deferredInstall.userChoice.then(function (c) { if (c && c.outcome === 'accepted') { track('install'); hb.hidden = true; } }).catch(function () {});
+          S.deferredInstall = null;
+          return;
+        }
+        var ua2 = navigator.userAgent || '';
+        var ios = /iphone|ipad|ipod/i.test(ua2) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+        $('#install-text').textContent = ios
+          ? 'On iPhone: tap the Share button (the square with the arrow), then \u201cAdd to Home Screen.\u201d'
+          : 'Open your browser menu (\u22ee) and choose \u201cAdd to Home screen\u201d or \u201cInstall app.\u201d';
+        $('#install-go').hidden = true;
+        $('#install').hidden = false;
+      });
+    }
     window.addEventListener('beforeinstallprompt', function (e) {
       e.preventDefault();
       S.deferredInstall = e;
@@ -1196,7 +1227,7 @@
       .then(function (res) {
         S.config = res[0].ok && res[0].v && typeof res[0].v === 'object' ? res[0].v : {};
         var ev = res[1].ok && res[1].v ? res[1].v : {};
-        S.meta = { generated: ev.generated, range_start: ev.range_start, range_end: ev.range_end, weekend_note: ev.weekend_note };
+        S.meta = { generated: ev.generated, range_start: ev.range_start, range_end: ev.range_end, weekend_note: ev.weekend_note, local_tip: ev.local_tip };
         var wk = res[2].ok && res[2].v ? res[2].v : {};
         var vn = res[3].ok && res[3].v ? res[3].v : {};
         var venues = Array.isArray(vn) ? vn : (vn.venues || []);
