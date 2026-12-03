@@ -1158,8 +1158,7 @@
     var tl = $('#towns-line');
     if (tl) { tl.textContent = c.towns_line || ''; tl.hidden = !c.towns_line; }
     var bl = $('#byline-text'); bl.textContent = '';
-    var bn = document.createElement('span'); bn.className = 'byline-name'; bn.textContent = c.agent_name || ''; bl.appendChild(bn);
-    if (c.agent_title) { var bt = document.createElement('span'); bt.className = 'byline-title'; bt.textContent = c.agent_title; bl.appendChild(bt); }
+    var bn = document.createElement('span'); bn.className = 'byline-name'; bn.textContent = 'by ' + (c.agent_name || ''); bl.appendChild(bn);
     var hs = safeUrl(c.headshot);
     if (hs) $('#headshot').src = hs;
     $('#headshot').alt = c.headshot_alt || '';
