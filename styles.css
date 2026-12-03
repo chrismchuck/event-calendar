@@ -294,30 +294,27 @@ main { max-width: 860px; margin: 0 auto; padding: 12px 14px 20px; outline: none;
   display: flex; gap: 12px; align-items: center;
   border-radius: var(--radius); padding: 14px 15px; margin: 16px 0;
 }
-/* Call-to-action boxes (talk + newsletter): frosted white so they stand apart from event cards */
+/* Call-to-action boxes (talk + newsletter): sunset block, same in day and evening, so "from Chris" always looks the same */
 .talk, .signup {
-  position: relative;
-  background: linear-gradient(135deg, rgba(255,255,255,.96), rgba(214,241,239,.92));
-  border: 2px solid var(--brand);
-  box-shadow: 0 6px 20px rgba(10,110,120,.14);
+  position: relative; color: #fff; border: 0;
+  background: linear-gradient(120deg, #e8892a 0%, #e0603c 48%, #c8455f 100%);
+  box-shadow: 0 10px 26px rgba(0,0,0,.25);
 }
-:root[data-theme="dark"] .talk, :root[data-theme="dark"] .signup {
-  background: linear-gradient(135deg, rgba(255,255,255,.16), rgba(255,255,255,.07));
-  border: 1.5px solid rgba(255,255,255,.42);
-  box-shadow: 0 0 0 1px rgba(79,216,207,.18), 0 10px 28px rgba(0,0,0,.35);
-  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+.talk h3, .signup h2 { color: #fff; }
+.talk p, .signup p { color: #fff; opacity: .95; }
+.talk img { border: 3px solid #fff; background: #d6f1ef; }
+.talk .btn, .signup .btn {
+  background: transparent; color: #fff; border: 2px solid #fff; font-weight: 700;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .talk, :root:not([data-theme="light"]) .signup {
-    background: linear-gradient(135deg, rgba(255,255,255,.16), rgba(255,255,255,.07));
-    border: 1.5px solid rgba(255,255,255,.42);
-    box-shadow: 0 0 0 1px rgba(79,216,207,.18), 0 10px 28px rgba(0,0,0,.35);
-    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
-  }
+.talk .btn-primary, .signup .btn-primary, .signup .btn-accent {
+  background: #fff; color: #b83a2c; border-color: #fff;
 }
+.talk a:not(.btn), .signup a:not(.btn) { color: #fff; }
+.signup input[type="email"] { border-color: rgba(255,255,255,.7); background: #fff; color: #13262b; }
+
 .talk img { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; flex: none; background: var(--brand-soft); }
 .talk h3 { margin: 0 0 2px; }
-.talk p { margin: 0 0 6px; font-size: .9rem; color: var(--muted); }
+.talk p { margin: 0 0 6px; font-size: .9rem; color: #fff; opacity: .95; }
 .talk .actions { margin-top: 4px; }
 .signup { border-radius: var(--radius); padding: 16px; margin: 18px 0; }
 .signup h2 { margin-bottom: 4px; }
