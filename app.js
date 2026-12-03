@@ -1163,9 +1163,9 @@
         var ios = /iphone|ipad|ipod/i.test(ua2) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
         var share = '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg>';
         var steps = ios
-          ? ['Tap the <b>Share</b> button ' + share + ' in Safari. On newer iPhones it\u2019s inside the <b>\u22ef</b> menu next to the web address.',
-             'Scroll down and tap <b>Add to Home Screen</b>.',
-             'Tap <b>Add</b>. The guide now opens with one tap, like an app.']
+          ? ['In Safari\u2019s bottom bar, tap the <b>\u22ef</b> button (on some iPhones it looks like <b>\u2261</b>). On older iPhones, tap the <b>Share</b> button ' + share + ' instead.',
+             'Tap <b>Share</b>, then scroll down and tap <b>Add to Home Screen</b>. Don\u2019t see it? Tap <b>View More</b> first.',
+             'Leave <b>Open as Web App</b> on and tap <b>Add</b>. The guide now opens with one tap, like an app.']
           : ['Open your browser menu (<b>\u22ee</b>).',
              'Tap <b>Install app</b> or <b>Add to Home screen</b>.',
              'Confirm. The guide now opens with one tap, like an app.'];
