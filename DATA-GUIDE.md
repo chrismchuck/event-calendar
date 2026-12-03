@@ -89,7 +89,7 @@ Don't use a slug that matches a site page name: `events`, `calendar`, `music`, `
 5. Write fresh 1–2 sentence descriptions.
 6. Check every weekly special is still running. Set `"active": false` if it stopped.
 7. Add any new venues to venues.json.
-8. Mark 3–6 events `"featured": true` for This Weekend (shown as "Chris's Picks") and write a short `weekend_note`.
+8. Mark 3–6 events `"featured": true` for This Weekend (shown as "Chris' Picks") and write a short `weekend_note`.
    Also write `local_tip`: 2–3 friendly sentences in Chris's voice about ONE thing worth doing this weekend (a practical tip: when to arrive, where to park, how to pair two events). Use only facts that are in this week's events data; never invent details or make personal claims about Chris (no "my kids", "my favorite"). Leave it out if nothing fits.
 9. Update `generated` in each file (events.json's `generated` is the "Updated Thursday, Dec 3" stamp).
 10. Run `node tools/validate-data.js`. Fix every ERROR. Then commit: `Weekly refresh 2026-12-03`.
