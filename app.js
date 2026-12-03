@@ -1142,7 +1142,12 @@
       go.hidden = !withButton;
       box.hidden = false;
     };
-    var hide = function () { box.hidden = true; store('installSeen', true); };
+    var hide = function () {
+      box.hidden = true; store('installSeen', true);
+      box.classList.remove('install-guide');
+      $('#install-steps').hidden = true; $('#install-title').hidden = true; $('#install-text').hidden = false;
+      $('#install-close').textContent = 'Not now';
+    };
     var hb = $('#install-btn');
     if (hb) {
       hb.hidden = false;
@@ -1156,11 +1161,23 @@
         }
         var ua2 = navigator.userAgent || '';
         var ios = /iphone|ipad|ipod/i.test(ua2) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-        $('#install-text').textContent = ios
-          ? 'On iPhone: tap the Share button (the square with the arrow), then \u201cAdd to Home Screen.\u201d'
-          : 'Open your browser menu (\u22ee) and choose \u201cAdd to Home screen\u201d or \u201cInstall app.\u201d';
+        var share = '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg>';
+        var steps = ios
+          ? ['Tap the <b>Share</b> button ' + share + ' in Safari. On newer iPhones it\u2019s inside the <b>\u22ef</b> menu next to the web address.',
+             'Scroll down and tap <b>Add to Home Screen</b>.',
+             'Tap <b>Add</b>. The guide now opens with one tap, like an app.']
+          : ['Open your browser menu (<b>\u22ee</b>).',
+             'Tap <b>Install app</b> or <b>Add to Home screen</b>.',
+             'Confirm. The guide now opens with one tap, like an app.'];
+        $('#install-steps').innerHTML = steps.map(function (t) { return '<li>' + t + '</li>'; }).join('');
+        $('#install-steps').hidden = false;
+        $('#install-title').hidden = false;
+        $('#install-text').hidden = true;
         $('#install-go').hidden = true;
+        $('#install-close').textContent = 'Got it';
+        $('#install').classList.add('install-guide');
         $('#install').hidden = false;
+        $('#install-close').focus();
       });
     }
     window.addEventListener('beforeinstallprompt', function (e) {
