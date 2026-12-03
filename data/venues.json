@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T22:55:00-05:00",
+  "generated": "2026-12-03T07:00:00-05:00",
   "venues": [
     {
       "slug": "clermont-city-hall",
@@ -267,6 +267,149 @@
       "address": "14501 S Orange Blossom Trail, Orlando, FL 32837",
       "website": "https://www.gatorland.com/",
       "events_url": "https://www.gatorland.com/plan-your-visit/events/",
+      "type": "theme-park"
+    },
+    {
+      "slug": "montverde-town-hall",
+      "name": "Montverde Town Hall",
+      "town": "Montverde",
+      "region": "South Lake",
+      "address": "17404 Sixth St, Montverde, FL 34756",
+      "website": "https://mymontverde.com/",
+      "type": "civic"
+    },
+    {
+      "slug": "minneola-trailhead-park",
+      "name": "Minneola Trailhead Park",
+      "town": "Minneola",
+      "region": "South Lake",
+      "address": "315 E Madison St, Minneola, FL 34715",
+      "website": "https://www.minneola.us/",
+      "type": "park"
+    },
+    {
+      "slug": "minneola-schoolhouse-library",
+      "name": "Minneola Schoolhouse Library",
+      "town": "Minneola",
+      "region": "South Lake",
+      "address": "302 W Pearl St, Minneola, FL 34715",
+      "website": "https://www.mylakelibrary.org/",
+      "type": "library"
+    },
+    {
+      "slug": "clermont-historic-village",
+      "name": "Clermont Historic Village",
+      "town": "Clermont",
+      "region": "South Lake",
+      "address": "490 West Ave, Clermont, FL 34711",
+      "website": "https://www.clermontfl.gov/",
+      "type": "other"
+    },
+    {
+      "slug": "citrus-tower",
+      "name": "Florida Citrus Tower",
+      "town": "Clermont",
+      "region": "South Lake",
+      "address": "141 S US Hwy 27, Clermont, FL 34711",
+      "type": "other"
+    },
+    {
+      "slug": "groveland-public-safety-complex",
+      "name": "Groveland Public Safety Complex (EOC)",
+      "town": "Groveland",
+      "region": "South Lake",
+      "address": "6825 SR 50, Groveland, FL 34736",
+      "website": "https://www.groveland-fl.gov/",
+      "type": "civic"
+    },
+    {
+      "slug": "withers-maguire-house",
+      "name": "Withers-Maguire House",
+      "town": "Ocoee",
+      "region": "West Orange",
+      "website": "https://www.ocoee.org/185/Special-Events",
+      "type": "other",
+      "notes": "Historic house museum downtown; check the city site for the address."
+    },
+    {
+      "slug": "windermere-town-hall",
+      "name": "Windermere Town Hall",
+      "town": "Windermere",
+      "region": "West Orange",
+      "address": "520 Main St, Windermere, FL 34786",
+      "website": "https://town.windermere.fl.us/",
+      "type": "civic",
+      "notes": "Also home to the Friday Windermere Farmers Market."
+    },
+    {
+      "slug": "nehrling-gardens",
+      "name": "Historic Nehrling Gardens",
+      "town": "Gotha",
+      "region": "West Orange",
+      "address": "2267 Hempel Ave, Gotha, FL 34734",
+      "website": "https://nehrlinggardens.org/",
+      "type": "park"
+    },
+    {
+      "slug": "ocls-horizon-west",
+      "name": "Horizon West Branch Library",
+      "town": "Horizon West",
+      "region": "West Orange",
+      "address": "4657 Hamlin Groves Trail, Winter Garden, FL 34787",
+      "website": "https://ocls.org/locations-hours/horizon-west-branch/",
+      "type": "library"
+    },
+    {
+      "slug": "ocls-windermere",
+      "name": "Windermere Branch Library",
+      "town": "Windermere",
+      "region": "West Orange",
+      "address": "530 Main St, Windermere, FL 34786",
+      "website": "https://ocls.org/",
+      "type": "library"
+    },
+    {
+      "slug": "ocls-west-oaks",
+      "name": "West Oaks Branch & Genealogy Center",
+      "town": "Ocoee",
+      "region": "West Orange",
+      "address": "1821 E Silver Star Rd, Ocoee, FL 34761",
+      "website": "https://ocls.org/",
+      "type": "library"
+    },
+    {
+      "slug": "dr-phillips-center",
+      "name": "Dr. Phillips Center for the Performing Arts",
+      "town": "Orlando",
+      "region": "Orlando",
+      "address": "445 S Magnolia Ave, Orlando, FL 32801",
+      "website": "https://www.drphillipscenter.org/",
+      "type": "theater"
+    },
+    {
+      "slug": "leu-gardens",
+      "name": "Harry P. Leu Gardens",
+      "town": "Orlando",
+      "region": "Orlando",
+      "address": "1920 N Forest Ave, Orlando, FL 32803",
+      "website": "https://www.leugardens.org/",
+      "type": "park"
+    },
+    {
+      "slug": "orlando-science-center",
+      "name": "Orlando Science Center",
+      "town": "Orlando",
+      "region": "Orlando",
+      "website": "https://www.osc.org/",
+      "type": "other"
+    },
+    {
+      "slug": "disney-springs",
+      "name": "Disney Springs",
+      "town": "Lake Buena Vista",
+      "region": "Orlando",
+      "address": "Disney Springs, Lake Buena Vista, FL 32830",
+      "website": "https://www.disneysprings.com/",
       "type": "theme-park"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T22:55:00-05:00",
+  "generated": "2026-12-03T07:00:00-05:00",
   "weeklies": [
     {
       "id": "downtown-clermont-farmers-market-sun",
@@ -17,7 +17,7 @@
       "source_url": "https://www.clermontdowntown.com/events",
       "active": true,
       "notes": "Produce, baked goods and local makers on West Montrose.",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "winter-garden-farmers-market-sat",
@@ -32,17 +32,17 @@
       "category": "Festivals & Markets",
       "price": "Free entry",
       "is_free": true,
-      "source_url": "https://www.wintergardenfarmersmarket.com/",
+      "source_url": "https://wgfl.gov/322/Farmers-Market",
       "active": true,
       "notes": "Year-round Saturday market at the Downtown Pavilion.",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "home-state-brewing-trivia-wed",
       "title": "General Knowledge Trivia",
       "day_of_week": "Wed",
       "start_time": "19:00",
-      "end_time": "20:00",
+      "end_time": "21:00",
       "town": "Horizon West",
       "region": "West Orange",
       "venue_name": "Home State Brewing Co.",
@@ -50,16 +50,16 @@
       "category": "Nightlife",
       "price": "See venue",
       "is_free": false,
-      "source_url": "https://www.homestatebrew.com/calendar",
+      "source_url": "https://www.homestatebrew.com/events",
       "active": true,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "home-state-brewing-jukebox-bingo-thu",
       "title": "Jukebox Bingo",
       "day_of_week": "Thu",
       "start_time": "19:00",
-      "end_time": "20:00",
+      "end_time": "21:00",
       "town": "Horizon West",
       "region": "West Orange",
       "venue_name": "Home State Brewing Co.",
@@ -67,10 +67,10 @@
       "category": "Nightlife",
       "price": "Free to play",
       "is_free": true,
-      "source_url": "https://www.homestatebrew.com/calendar",
+      "source_url": "https://www.homestatebrew.com/events",
       "active": true,
       "notes": "Music bingo.",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "cinepolis-hamlin-half-price-tue",
@@ -107,6 +107,24 @@
       "active": true,
       "notes": "All day; hours per restaurant.",
       "last_verified": "2026-12-01"
+    },
+    {
+      "id": "windermere-farmers-market-fri",
+      "title": "Windermere Farmers Market",
+      "day_of_week": "Fri",
+      "start_time": "08:00",
+      "end_time": "14:00",
+      "town": "Windermere",
+      "region": "West Orange",
+      "venue_name": "Windermere Town Hall",
+      "venue_slug": "windermere-town-hall",
+      "category": "Festivals & Markets",
+      "price": "Free entry",
+      "is_free": true,
+      "source_url": "https://town.windermere.fl.us/event/farmers-market-43/2026-12-04",
+      "active": true,
+      "notes": "Friday market on the Town Hall grounds.",
+      "last_verified": "2026-12-03"
     }
   ]
 }

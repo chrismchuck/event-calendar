@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-01T22:55:00-05:00",
+  "generated": "2026-12-03T07:00:00-05:00",
   "range_start": "2026-12-03",
   "range_end": "2026-12-13",
-  "weekend_note": "Big holiday weekend: Clermont and Winter Garden both light their trees Friday night, then both cities parade Saturday at 10 a.m. Lake Eola's free Snowfall starts Saturday at dusk.",
+  "weekend_note": "Lights-on weekend: Clermont, Winter Garden and Lake Eola all light their trees Friday, and Montverde follows Saturday night. Saturday morning brings back-to-back parades in Clermont and Winter Garden, then Winter Garden's Holiday Night Market and Lake Eola's first snowfall.",
   "events": [
     {
       "id": "2026-12-04-light-up-clermont",
@@ -26,7 +26,7 @@
       "source_name": "City of Clermont",
       "source_url": "https://www.clermontfl.gov/429/Light-Up-Clermont",
       "featured": true,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-05-clermont-christmas-parade",
@@ -49,7 +49,7 @@
       "source_name": "City of Clermont",
       "source_url": "https://www.clermontfl.gov/442/Clermont-Christmas-Parade",
       "featured": true,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-enchanted-forest-of-trees-clermont",
@@ -73,7 +73,7 @@
       "source_name": "City of Clermont",
       "source_url": "https://www.clermontfl.gov/444/Enchanted-Forest-of-Trees",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-05-home-for-the-holidays-cpac",
@@ -86,13 +86,13 @@
       "venue_slug": "clermont-performing-arts-center",
       "address": "3700 S Hwy 27, Clermont, FL 34711",
       "category": "Arts & Theater",
-      "price": "Tickets required",
+      "price": "Tickets required (see event page)",
       "is_free": false,
-      "description": "A nostalgic big band Christmas show with an immersive twist. Tickets through the Performing Arts Center.",
+      "description": "Singer Dianne Garvis leads a big band Christmas show at the Performing Arts Center, with a moment set aside to honor local veterans. Ticket price isn't listed on the center's page.",
       "source_name": "Clermont Performing Arts Center",
       "source_url": "https://clermontperformingarts.com/home-for-the-holidays/",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-08-clermont-city-council",
@@ -112,7 +112,7 @@
       "source_name": "City of Clermont",
       "source_url": "https://www.clermontfl.gov/Calendar.aspx?EID=6946&month=12&year=2026&day=1&calType=0",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-11-winters-night-candlelight-cpac",
@@ -131,7 +131,7 @@
       "source_name": "Clermont Performing Arts Center",
       "source_url": "https://clermontperformingarts.com/laprimavera-strings/",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-13-sounds-of-the-season-cpac",
@@ -146,11 +146,11 @@
       "category": "Music",
       "price": "Tickets required",
       "is_free": false,
-      "description": "The Lake Community band plays a seasonal concert. Tickets are sold online.",
+      "description": "The 50-plus-member Lake Community Concert Band plays its first winter concert, a program of seasonal favorites. Tickets are sold online; price isn't listed.",
       "source_name": "Clermont Performing Arts Center",
       "source_url": "https://clermontperformingarts.com/lc-sounds-season-band/",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-12-lakeridge-holiday-open-house",
@@ -170,7 +170,7 @@
       "source_name": "Lakeridge Winery & Vineyards",
       "source_url": "https://www.lakeridgewinery.com/Events/",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-13-lakeridge-holiday-open-house",
@@ -190,7 +190,7 @@
       "source_name": "Lakeridge Winery & Vineyards",
       "source_url": "https://www.lakeridgewinery.com/Events/",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-04-groveland-elf-festival",
@@ -200,7 +200,7 @@
       "all_day": false,
       "town": "Groveland",
       "region": "South Lake",
-      "venue_name": "Groveland EOC",
+      "venue_name": "Groveland Public Safety Complex (EOC)",
       "address": "6825 SR 50, Groveland, FL 34736",
       "category": "Holiday",
       "tags": [
@@ -208,11 +208,12 @@
       ],
       "price": "Free to attend",
       "is_free": true,
-      "description": "The Groveland Police Department hosts an elf-themed family night with a decorated Christmas tree auction.",
+      "description": "Groveland Police host a free family night with kids' games and prizes, plus an auction of decorated Christmas trees that benefits Groveland Police Charities.",
       "source_name": "City of Groveland",
       "source_url": "https://www.groveland-fl.gov/Calendar.aspx?EID=3723&month=12&year=2026&day=1&calType=0",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03",
+      "venue_slug": "groveland-public-safety-complex"
     },
     {
       "id": "2026-12-05-groveland-traditional-archery",
@@ -229,13 +230,13 @@
       "tags": [
         "outdoor"
       ],
-      "price": "See city page",
+      "price": "$10 per person (ages 6+, register with the city)",
       "is_free": false,
       "description": "Try traditional archery at Cherry Lake Park in a morning session run by the city's Outdoor Adventure Series.",
       "source_name": "City of Groveland",
       "source_url": "https://www.groveland-fl.gov/Calendar.aspx?EID=3681&month=12&year=2026&day=1&calType=0",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-07-groveland-city-council",
@@ -255,7 +256,7 @@
       "source_name": "City of Groveland",
       "source_url": "https://www.groveland-fl.gov/Calendar.aspx?EID=3413&month=12&year=2026&day=1&calType=0",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-08-groveland-menorah-lighting",
@@ -278,7 +279,7 @@
       "source_name": "City of Groveland",
       "source_url": "https://www.groveland-fl.gov/Calendar.aspx?EID=3722&month=12&year=2026&day=1&calType=0",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-11-groveland-block-party-tree-lighting",
@@ -298,17 +299,16 @@
       ],
       "price": "Free to attend",
       "is_free": true,
-      "description": "Groveland's monthly lakeside block party gets a holiday upgrade, with a tree lighting at Lake David Park.",
+      "description": "Groveland's monthly block party goes festive: Santa and Mrs. Claus photos from 5 to 7 p.m. in the E.L. Puryear Building, live music, and the tree lighting at Veterans Park at 7.",
       "source_name": "City of Groveland",
       "source_url": "https://www.groveland-fl.gov/Calendar.aspx?EID=2702&month=12&year=2026&day=1&calType=0",
-      "featured": true,
-      "last_verified": "2026-12-01"
+      "featured": false,
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-12-groveland-christmas-parade",
       "title": "Groveland 35th Annual Christmas Parade",
       "start": "2026-12-12T10:00:00-05:00",
-      "end": "2026-12-12T12:00:00-05:00",
       "all_day": false,
       "town": "Groveland",
       "region": "South Lake",
@@ -322,11 +322,11 @@
       ],
       "price": "Free to watch",
       "is_free": true,
-      "description": "Groveland's 35th hometown Christmas parade, staged from Lake David Park.",
+      "description": "Groveland's 35th hometown Christmas parade steps off at 10 a.m. with a \"Candy Cane Christmas\" theme, staged from Lake David Park.",
       "source_name": "City of Groveland",
-      "source_url": "https://www.groveland-fl.gov/Calendar.aspx?EID=3632&month=12&year=2026&day=1&calType=0",
+      "source_url": "https://www.groveland-fl.gov/741/Groveland-Christmas-Parade",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-winter-garden-main-street-holiday-stroll",
@@ -349,9 +349,9 @@
       "is_free": true,
       "description": "South Main Street between Plant and Joiner is dressed up with decorated trees, overhead market lights and photo spots, and the shops and restaurants stay festive. Runs through Jan. 3.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-04-light-up-winter-garden",
@@ -371,11 +371,11 @@
       ],
       "price": "Free",
       "is_free": true,
-      "description": "The 39th annual lighting at City Hall happens at 6:15 p.m., followed by live entertainment while downtown streets close to cars. It also opens the projection light show on City Hall.",
+      "description": "The 39th annual tree lighting at City Hall is at 6:15 p.m., with Roots & Rosin playing at the Centennial Plaza gazebo and street performers downtown until 9. It also kicks off the projection light show on City Hall.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
       "featured": true,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-winter-garden-light-show",
@@ -397,9 +397,9 @@
       "is_free": true,
       "description": "A 25-minute animated show projected onto City Hall and set to holiday music, looping 6 to 9 p.m. on select nights: Dec. 4–6, 11–13, 18–20 and 26–27. Street performers work the downtown crowd on most of those nights.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-04-carols-in-the-garden",
@@ -415,9 +415,9 @@
       "is_free": false,
       "description": "A Christmas concert on the front steps of First Baptist Church Winter Garden, the same night as the city's tree lighting.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-05-winter-garden-christmas-parade",
@@ -438,9 +438,9 @@
       "is_free": true,
       "description": "The parade lines up at Dillard and Palmetto, heads north on Dillard, then west on Plant Street to Park Avenue. Santa brings up the rear.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-05-winter-garden-holiday-night-market",
@@ -459,11 +459,11 @@
       ],
       "price": "Free entry",
       "is_free": true,
-      "description": "Holiday vendors, food, drinks and rotating stage acts at the Downtown Pavilion. The city's schedule lists Dec. 5 but its shopping page says Dec. 6, so check before you go.",
+      "description": "Holiday vendors, food and stage acts (school choirs, Dickens Carolers, the community choir) at the Downtown Pavilion, rain or shine. Free Santa photos 6:30 to 8 p.m., plus free parking and a shuttle.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
-      "featured": false,
-      "last_verified": "2026-12-01"
+      "source_url": "https://wgfl.gov/923/Holiday-Night-Market-2026---December-5",
+      "featured": true,
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-05-winter-garden-golf-cart-parade",
@@ -484,9 +484,9 @@
       "is_free": true,
       "description": "The 14th annual parade of decked-out golf carts rolls along West Plant Street. It's free to watch, and carts pay $100 to enter.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-winter-garden-santa-run",
@@ -505,11 +505,11 @@
       ],
       "price": "Free",
       "is_free": true,
-      "description": "Santa rides through neighborhoods with firefighters, police and city helpers from 5:45 to 9 p.m. The zones are: Dec. 7 northwest, Dec. 8 northeast, Dec. 9 CR 545 west side, Dec. 10 CR 545 east side, Dec. 11 CR 535/Daniels Rd, and Dec. 12 Beulah/Windermere Rd.",
+      "description": "Santa rides through neighborhoods with firefighters, police and city helpers from 5:45 to 9 p.m.: Dec. 7 northwest, Dec. 8 northeast, Dec. 9 CR 545 west side, Dec. 10 CR 545 east side, Dec. 11 CR 535/Daniels Rd and Dec. 12 Beulah/Windermere Rd. Dec. 14 is the rain date.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-08-winter-garden-chanukah-celebration",
@@ -531,9 +531,9 @@
       "is_free": false,
       "description": "Chabad of Winter Garden lights the menorah downtown with a community celebration.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-winter-garden-carriage-tours",
@@ -554,9 +554,9 @@
       "is_free": false,
       "description": "Twenty-minute carriage rides through downtown's lights, 5:30 to 8:30 p.m. on select nights through Dec. 30. Board at W. Highland Ave. and Tremaine St. Reservations and a fee through SOUL Haven Ranch.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-its-a-wonderful-life-garden-theatre",
@@ -572,11 +572,11 @@
       "category": "Arts & Theater",
       "price": "Tickets required",
       "is_free": false,
-      "description": "DNA Productions stages the holiday classic as a 1940s radio broadcast. Shows are at 7:30 p.m. Dec. 9–12 and 15–19, with 2 p.m. matinees Dec. 12–13 and 19–20.",
+      "description": "DNA Productions stages the holiday classic as a 1940s radio broadcast, running through Dec. 20. City listings disagree on exact show times (and the ticket site lists a Dec. 6 preview), so confirm times on the DNA Productions ticket site.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-10-winter-garden-wine-walk",
@@ -594,9 +594,9 @@
       "is_free": false,
       "description": "A downtown wine walk benefiting the Orlando Choral Society. Tickets through Eventbrite.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-11-winter-garden-plaza-dickens-carolers",
@@ -618,9 +618,9 @@
       "is_free": true,
       "description": "Victorian-costumed carolers at the Centennial Plaza gazebo. Pair it with the light show at City Hall.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-12-winter-garden-farmers-market-santa",
@@ -640,11 +640,11 @@
       ],
       "price": "Free",
       "is_free": true,
-      "description": "Santa visits the Saturday market from 9 to noon to collect wish lists and pose for photos. One part of the city's page lists Dec. 13 instead, so check before you go.",
+      "description": "Santa drops by the Saturday market from 9 to noon to collect wish lists and pose for photos. He's back again Dec. 19.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/322/Farmers-Market",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-12-winter-garden-plaza-santa-sisters",
@@ -666,9 +666,9 @@
       "is_free": true,
       "description": "Holiday harmonies at the Centennial Plaza gazebo, the same night as the City Hall light show.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://www.cwgdn.com/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-05-christmas-at-hamlin",
@@ -691,8 +691,8 @@
       "description": "Hamlin's holiday festival on the Lake District green, with a tree lighting and caroling at 6 p.m.",
       "source_name": "Hamlin Town Center",
       "source_url": "https://hamlinfl.com/events/",
-      "featured": true,
-      "last_verified": "2026-12-01"
+      "featured": false,
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-venardos-circus-hamlin",
@@ -700,22 +700,21 @@
       "start": "2026-11-25T00:00:00-05:00",
       "end": "2026-12-14T00:00:00-05:00",
       "all_day": true,
-      "town": "Horizon West",
+      "town": "Ocoee",
       "region": "West Orange",
-      "venue_name": "Hamlin open space (north of Walmart)",
-      "venue_slug": "hamlin-town-center",
-      "address": "4830 Hamlin Groves Trail, Winter Garden, FL 34787",
+      "venue_name": "Downtown Ocoee (Geneva St.)",
+      "address": "112 W Geneva St, Ocoee, FL 34761",
       "category": "Family & Kids",
       "tags": [
         "kids"
       ],
-      "price": "Tickets required",
+      "price": "From $28.95 adults, $17.95 kids 3–12",
       "is_free": false,
-      "description": "A one-ring, Broadway-style circus under a big top north of the Hamlin Walmart. Multiple shows daily through Dec. 13.",
+      "description": "Venardos' one-ring, Broadway-style circus under a big top, running through Dec. 13 (dark Dec. 7–8 per listings). Last week we listed it at Hamlin, but 2026 ticket listings place it in downtown Ocoee, so check venardoscircus.com before you go.",
       "source_name": "Venardos Circus",
       "source_url": "https://venardoscircus.com/",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-06-homegrown-market-hamlin",
@@ -735,7 +734,7 @@
       ],
       "price": "Free entry",
       "is_free": true,
-      "description": "First-Sunday local makers market at Home State Brewing, with Cars & Coffee alongside.",
+      "description": "First-Sunday local makers market at Home State Brewing, with Cars & Coffee alongside. Couldn't reconfirm it this week (Home State's calendar shows its holiday market on Sat. Dec. 5 instead), so check Hamlin's events page first.",
       "source_name": "Hamlin Town Center",
       "source_url": "https://hamlinfl.com/events/",
       "featured": false,
@@ -758,11 +757,11 @@
       ],
       "price": "Free",
       "is_free": true,
-      "description": "Downtown Ocoee's free holiday afternoon has a kids' zone, special guests and the city's tree lighting.",
+      "description": "Downtown Ocoee's free holiday afternoon has a kids' zone, rides, music, food trucks, a holiday market and Santa photos, with the tree lighting at 6:15 p.m. (Times are from news coverage; the city page lists only the date.)",
       "source_name": "City of Ocoee",
-      "source_url": "https://www.ocoee.org/Calendar.aspx?EID=7278&month=12&year=2026&day=1&calType=0",
+      "source_url": "https://www.ocoee.org/185/Special-Events",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-12-03-holiday-on-the-drive",
@@ -777,7 +776,7 @@
       "category": "Festivals & Markets",
       "price": "See event page",
       "is_free": false,
-      "description": "College Park's Edgewater Drive hosts a holiday evening along its shops and restaurants.",
+      "description": "College Park's Edgewater Drive hosts a holiday evening along its shops and restaurants; past years have had Santa, carolers and food trucks. Couldn't reconfirm 2026 details this week, so check the city page.",
       "source_name": "City of Orlando",
       "source_url": "https://www.orlando.gov/Events/Holiday-on-the-Drive-2026",
       "featured": false,
@@ -801,11 +800,11 @@
       ],
       "price": "Free",
       "is_free": true,
-      "description": "Fifteen-minute bursts of \"snow\" fall on Washington Street by the Lake Eola House every half hour from 6 to 9 p.m. on Fri.–Sun., Dec. 5 through 20. Santa visits the Eola House the same nights, 5:30 to 9 p.m., with a first-come virtual queue.",
+      "description": "Fifteen-minute bursts of \"snow\" fall by the Lake Eola House every half hour from 6 to 9 p.m. on weekend nights Dec. 5–20. Santa (5:30–9 p.m., virtual queue), a holiday train, Grinch's Lair and the Merry Market run on the same nights.",
       "source_name": "City of Orlando",
       "source_url": "https://www.orlando.gov/Events/Snowfall-2026",
       "featured": true,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-oh-what-fun-holiday-festival-lake-nona",
@@ -825,7 +824,7 @@
       ],
       "price": "See event page",
       "is_free": false,
-      "description": "Lake Nona Town Center's holiday weekends (Dec. 4–6, 11–13 and 18–20) bring Santa's Cottage visits (book ahead), holiday Boxi Park weekends and more. Opening night Dec. 4 has a tree lighting, 6 to 10 p.m.",
+      "description": "Lake Nona Town Center's holiday weekends (Dec. 4–6, 11–13 and 18–20) bring Santa's Cottage visits (book ahead), holiday Boxi Park weekends and more. Opening night Dec. 4 has a tree lighting, 6 to 10 p.m. Couldn't reconfirm 2026 dates this week (one Lake Nona page says Dec. 5–21), so check before you go.",
       "source_name": "Lake Nona",
       "source_url": "https://lakenona.com/events/oh-what-fun-holiday-festival/?date=2026-12-04",
       "featured": false,
@@ -840,18 +839,18 @@
       "region": "Orlando",
       "venue_name": "Lake Nona Town Center",
       "venue_slug": "lake-nona-town-center",
-      "address": "Lake Nona Town Center, Orlando, FL 32827",
+      "address": "6900 Tavistock Lakes Blvd, Orlando, FL 32827",
       "category": "Outdoors & Fitness",
       "tags": [
         "outdoor"
       ],
-      "price": "Registration required",
+      "price": "$25 ($50 with swag)",
       "is_free": false,
       "description": "A holiday 5K through Lake Nona Town Center. Registration on the event page.",
       "source_name": "Lake Nona",
       "source_url": "https://lakenona.com/events/oh-what-fun-run-5k/?date=2026-12-05",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-epcot-festival-of-the-holidays",
@@ -874,7 +873,7 @@
       "source_name": "Walt Disney World",
       "source_url": "https://disneyworld.disney.go.com/events-tours/epcot/holiday-festival/",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-mickeys-very-merry-christmas-party",
@@ -897,7 +896,7 @@
       "source_name": "Walt Disney World",
       "source_url": "https://disneyworld.disney.go.com/events-tours/mickeys-very-merry-christmas-party/",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-disney-jollywood-nights",
@@ -911,13 +910,13 @@
       "venue_slug": "hollywood-studios",
       "address": "351 S Studio Dr, Lake Buena Vista, FL 32830",
       "category": "Theme Parks",
-      "price": "Separate ticket (about $194–$199 in Dec.)",
+      "price": "$194–$199 ages 10+ ($184–$189 ages 3–9)",
       "is_free": false,
       "description": "Hollywood Studios' ticketed holiday nights, 7:30 p.m. to 12:30 a.m., with Muppets-hosted shows and short waits. December nights: 5, 7, 12, 14, 19, 21 and 23, plus Jan. 3 and 5.",
       "source_name": "Disney Parks Blog",
       "source_url": "https://disneyparksblog.com/wdw/disney-jollywood-nights-dates-tickets-and-more/",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-holidays-at-walt-disney-world",
@@ -940,7 +939,7 @@
       "source_name": "Walt Disney World",
       "source_url": "https://disneyworld.disney.go.com/events-tours/calendar/",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-holidays-at-universal-orlando",
@@ -959,11 +958,11 @@
       ],
       "price": "Park ticket required",
       "is_free": false,
-      "description": "Grinchmas in Seuss Landing, Christmas in the Wizarding World of Harry Potter, and a holiday parade featuring Macy's. Runs through Jan. 3.",
+      "description": "Grinchmas, Christmas in the Wizarding World across three parks and the holiday parade featuring Macy's, plus Epic Universe's first holiday season with decor in Super Nintendo World, Isle of Berk and Celestial Park. Runs through Jan. 3.",
       "source_name": "Universal Orlando",
-      "source_url": "https://www.universalorlando.com/web/en/us/things-to-do/whats-happening",
+      "source_url": "https://www.universalorlando.com/web/en/us/things-to-do/events/holidays-at-universal/index.html",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-seaworld-christmas-celebration",
@@ -980,13 +979,13 @@
       "tags": [
         "kids"
       ],
-      "price": "Park ticket required",
+      "price": "Included with park admission",
       "is_free": false,
-      "description": "SeaWorld's holiday lights and seasonal shows on select dates through Jan. 4. Check the park calendar for nights.",
+      "description": "Holiday lights, the Sesame Street Christmas parade, a Christmas market, ice shows on select dates and nightly fireworks at close. A Hanukkah celebration runs Dec. 4–12.",
       "source_name": "SeaWorld Orlando",
       "source_url": "https://seaworld.com/orlando/events/",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "all_day": false,
@@ -995,7 +994,7 @@
         "outdoor"
       ],
       "featured": false,
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-03",
       "id": "2026-12-05-oakland-santas-lane",
       "title": "Santa's Lane in Oakland",
       "start": "2026-12-05T13:00:00-05:00",
@@ -1008,7 +1007,7 @@
       "category": "Holiday",
       "price": "Free (no admission listed)",
       "is_free": true,
-      "description": "Oakland's small-town Christmas afternoon at the Town Center: visit Santa and his helpers, hand over wish lists, and shop festive vendors. Follow signs for event parking.",
+      "description": "Oakland's small-town Christmas afternoon at the Historic Town Center: visit Santa and his helpers, hand over wish lists and shop festive vendors. Follow signs for event parking.",
       "source_name": "Town of Oakland",
       "source_url": "https://oaklandfl.gov/Calendar.aspx?EID=4172&month=12&year=2026&day=1&calType=0"
     },
@@ -1051,7 +1050,7 @@
       "category": "Holiday",
       "price": "Free",
       "is_free": true,
-      "description": "Ocoee firefighters bring Santa through town on three evenings: Dec. 3 (6 to 8:30 p.m.), Dec. 8 and Dec. 10 (5:30 to 8:30 p.m.). Check the city calendar for routes.",
+      "description": "Ocoee firefighters bring Santa through town on three evenings: Dec. 3 (6 to 8:30 p.m.), Dec. 8 and Dec. 10 (5:30 to 8:30 p.m.). Check the city calendar for routes. Couldn't reconfirm on the city site this week.",
       "source_name": "City of Ocoee",
       "source_url": "https://www.ocoee.org/Calendar.aspx?EID=7383&month=12&year=2026&day=1&calType=0"
     },
@@ -1062,7 +1061,7 @@
         "outdoor"
       ],
       "featured": false,
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-03",
       "id": "2026-12-04-orlando-tree-lighting-lake-eola",
       "title": "City of Orlando Tree Lighting at Lake Eola",
       "start": "2026-12-04T17:30:00-05:00",
@@ -1075,9 +1074,9 @@
       "category": "Holiday",
       "price": "Free",
       "is_free": true,
-      "description": "Music starts at the Lake Eola Amphitheater at 5:30 p.m., and the main stage show at 7 p.m. builds to the lighting of the city's Christmas tree.",
+      "description": "Music starts at the Lake Eola Amphitheater at 5:30 p.m. and the 7 p.m. main stage show builds to lighting the city's tree, with food trucks, snowfall, Santa photos and the Merry Market.",
       "source_name": "City of Orlando",
-      "source_url": "https://www.orlando.gov/Events/2022-Tree-Lighting-Celebration"
+      "source_url": "https://www.orlando.gov/Events/2025-Tree-Lighting-Celebration"
     },
     {
       "id": "2026-legoland-christmas-bricktacular",
@@ -1096,11 +1095,11 @@
       ],
       "price": "Included with park admission",
       "is_free": false,
-      "description": "LEGOLAND's holiday season on select dates through Jan. 3, with brick-built holiday displays, seasonal shows and a Christmas drone show on certain nights. It's about an hour south of Clermont, a good pick for younger kids.",
+      "description": "LEGOLAND's holiday event with brick-built displays, seasonal shows, a new light trail and a Christmas drone show. Event days in this window are Dec. 5–6 and 12–13. It's about an hour south of Clermont, a good pick for younger kids.",
       "source_name": "LEGOLAND Florida",
       "source_url": "https://www.legoland.com/florida/blog/holidays-at-legoland/",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "2026-gatorland-holiday-ho-ho-ho-down",
@@ -1124,7 +1123,674 @@
       "source_name": "Gatorland",
       "source_url": "https://www.gatorland.com/plan-your-visit/events/",
       "featured": false,
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-05-light-up-montverde",
+      "title": "Light Up Montverde",
+      "start": "2026-12-05T17:30:00-05:00",
+      "end": "2026-12-05T20:30:00-05:00",
+      "town": "Montverde",
+      "region": "South Lake",
+      "venue_name": "Montverde Town Hall",
+      "venue_slug": "montverde-town-hall",
+      "address": "17404 Sixth St, Montverde, FL 34756",
+      "category": "Holiday",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "See event page",
+      "is_free": true,
+      "featured": true,
+      "source_name": "Town of Montverde",
+      "source_url": "https://mymontverde.com/save-the-date-with-the-town-of-montverde/",
+      "description": "Montverde's small-town holiday night: the mayor lights the tree, then carols, hot dogs and chili, Mr. and Mrs. Claus and a movie under the lights.",
+      "all_day": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-05-montverde-santa-fire-truck",
+      "title": "Santa's Fire Truck Ride Through Montverde",
+      "start": "2026-12-05T10:00:00-05:00",
+      "end": "2026-12-05T11:00:00-05:00",
+      "town": "Montverde",
+      "region": "South Lake",
+      "venue_name": "Streets of Montverde",
+      "address": "Montverde, FL 34756",
+      "category": "Holiday",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "Free",
+      "is_free": true,
+      "source_name": "Town of Montverde",
+      "source_url": "https://mymontverde.com/santa-claus-is-coming-to-montverde-this-saturday/",
+      "description": "Santa tours Montverde on a fire truck; the town posts a route map with arrival times. The town's post says \"Saturday, December 6,\" but Saturday is Dec. 5, so double-check the post.",
+      "all_day": false,
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-08-montverde-town-council",
+      "title": "Montverde Town Council Meeting",
+      "start": "2026-12-08T19:00:00-05:00",
+      "town": "Montverde",
+      "region": "South Lake",
+      "venue_name": "Montverde Town Hall",
+      "venue_slug": "montverde-town-hall",
+      "address": "17404 Sixth St, Montverde, FL 34756",
+      "category": "Civic",
+      "price": "Free",
+      "is_free": true,
+      "source_name": "Town of Montverde",
+      "source_url": "https://mymontverde.com/town-meetings/town-council-regular-meeting-tuesday-december-8-2026-at-700-pm-at-town-hall/",
+      "description": "The Town Council's regular monthly meeting at Town Hall; the public is welcome.",
+      "all_day": false,
+      "tags": [],
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-05-minneola-centennial",
+      "title": "Minneola 100th Centennial Celebration",
+      "start": "2026-12-05T14:00:00-05:00",
+      "end": "2026-12-05T20:00:00-05:00",
+      "town": "Minneola",
+      "region": "South Lake",
+      "venue_name": "Minneola Trailhead Park",
+      "venue_slug": "minneola-trailhead-park",
+      "address": "315 E Madison St, Minneola, FL 34715",
+      "category": "Festivals & Markets",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "See event page",
+      "is_free": true,
+      "source_name": "South Lake Tablet (city site unreachable)",
+      "source_url": "https://sltablet.com/2026/12/02/city-of-minneola-to-celebrate-100-years-with-centennial-celebration/",
+      "description": "Minneola marks its 100th birthday with live music, a cooking contest and food trucks from afternoon into evening. Details come from local news because the city's site wouldn't load.",
+      "all_day": false,
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-12-minneola-moonlight-parade",
+      "title": "Minneola Moonlight Christmas Parade",
+      "start": "2026-12-12T18:00:00-05:00",
+      "town": "Minneola",
+      "region": "South Lake",
+      "venue_name": "South Main Avenue",
+      "address": "S Main Ave (Virginia St to Pearl St), Minneola, FL 34715",
+      "category": "Holiday",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "Free to watch",
+      "is_free": true,
+      "source_name": "South Lake Tablet (city site unreachable)",
+      "source_url": "https://sltablet.com/2026/12/01/minneola-to-host-9th-annual-moonlight-christmas-parade-on-december-12/",
+      "description": "The 9th annual nighttime parade of lit-up floats along South Main Avenue, finishing with Santa. Bring an unwrapped toy for his sleigh.",
+      "all_day": false,
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-12-minneola-santas-workshop",
+      "title": "Santa's Workshop at Minneola Library",
+      "start": "2026-12-12T19:00:00-05:00",
+      "end": "2026-12-12T21:00:00-05:00",
+      "town": "Minneola",
+      "region": "South Lake",
+      "venue_name": "Minneola Schoolhouse Library",
+      "venue_slug": "minneola-schoolhouse-library",
+      "address": "302 W Pearl St, Minneola, FL 34715",
+      "category": "Library & Classes",
+      "tags": [
+        "kids"
+      ],
+      "price": "See event page",
+      "is_free": true,
+      "source_name": "South Lake Tablet",
+      "source_url": "https://sltablet.com/2026/12/01/minneola-to-host-9th-annual-moonlight-christmas-parade-on-december-12/",
+      "description": "After the Moonlight Parade, the library offers Santa photos, holiday crafts and treats.",
+      "all_day": false,
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-santa-historic-village-clermont",
+      "title": "Santa & Mrs. Claus at Clermont's Historic Village",
+      "start": "2026-12-04T18:00:00-05:00",
+      "end": "2026-12-04T20:30:00-05:00",
+      "town": "Clermont",
+      "region": "South Lake",
+      "venue_name": "Clermont Historic Village",
+      "venue_slug": "clermont-historic-village",
+      "address": "490 West Ave, Clermont, FL 34711",
+      "category": "Holiday",
+      "tags": [
+        "kids"
+      ],
+      "price": "Free",
+      "is_free": true,
+      "source_name": "South Lake Tablet / City of Clermont",
+      "source_url": "https://sltablet.com/2026/12/01/santa-and-mrs-claus-to-bring-christmas-cheer-to-clermonts-historic-village/",
+      "description": "Free photos with the Clauses during Light Up Clermont, hosted by the Kiwanis Club of South Lake County. Wear your holiday best.",
+      "all_day": false,
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-much-ado-about-nothing-lssc-clermont",
+      "title": "LSSC Theatre: Much Ado About Nothing, Love Among the Stars",
+      "start": "2026-12-04T18:00:00-05:00",
+      "end": "2026-12-06T00:00:00-05:00",
+      "town": "Clermont",
+      "region": "South Lake",
+      "venue_name": "Clermont Arts & Recreation Center",
+      "venue_slug": "clermont-performing-arts-center",
+      "address": "3700 S Hwy 27, Clermont, FL 34711",
+      "category": "Arts & Theater",
+      "price": "$10 students, $15 community",
+      "is_free": false,
+      "source_name": "South Lake Tablet (college ticket page blocked)",
+      "source_url": "https://sltablet.com/2026/12/02/lake-sumter-state-college-performing-arts-students-take-shakespeare-to-outer-space-with-much-ado-about-nothing-love-among-the-stars/",
+      "description": "Lake-Sumter State College students launch Shakespeare's comedy into outer space. Shows Fri. Dec. 4 at 6 p.m. and Sat. Dec. 5 at 1 and 6 p.m.",
+      "all_day": false,
+      "tags": [],
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-05-chanukah-celebration-clermont",
+      "title": "Congregation Sinai Community Chanukah Celebration",
+      "start": "2026-12-05T19:00:00-05:00",
+      "town": "Clermont",
+      "region": "South Lake",
+      "venue_name": "Clermont Arts & Recreation Center",
+      "venue_slug": "clermont-performing-arts-center",
+      "address": "3700 S Hwy 27, Clermont, FL 34711",
+      "category": "Holiday",
+      "price": "$18 adults; under 12 free",
+      "is_free": false,
+      "source_name": "South Lake Tablet",
+      "source_url": "https://sltablet.com/2026/12/01/congregation-sinai-invites-the-community-to-celebrate-chanukah-in-clermont-december-5/",
+      "description": "Homemade latkes, live music from the Joe Goldovitz & Friends Band and a short community skit. The RSVP deadline has passed, so call 352-243-5353 to check for space.",
+      "all_day": false,
+      "tags": [],
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-06-elks-lighted-boat-parade",
+      "title": "South Lake Elks Lighted Boat Parade",
+      "start": "2026-12-06T17:30:00-05:00",
+      "town": "Clermont",
+      "region": "South Lake",
+      "venue_name": "Clermont Chain of Lakes",
+      "address": "Clermont Chain of Lakes, Clermont, FL 34711",
+      "category": "Holiday",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "Free to watch",
+      "is_free": true,
+      "source_name": "South Lake Tablet",
+      "source_url": "https://sltablet.com/2026/12/01/light-up-the-lakes-south-lake-elks-lodge-announces-annual-lighted-boat-parade/",
+      "description": "Lit-up boats cruise the Clermont Chain of Lakes in the Elks Lodge's annual parade (5:30 p.m. is boat lineup). Sources disagree: one local guide lists Sat. Dec. 5 at 6 p.m. viewable from Waterfront Park, while the newer article says Sun. Dec. 6.",
+      "all_day": false,
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-citrus-tower-light-show-clermont",
+      "title": "Citrus Tower Holiday Light Show",
+      "start": "2026-11-27T00:00:00-05:00",
+      "end": "2027-01-01T00:00:00-05:00",
+      "all_day": true,
+      "town": "Clermont",
+      "region": "South Lake",
+      "venue_name": "Florida Citrus Tower",
+      "venue_slug": "citrus-tower",
+      "address": "141 S US Hwy 27, Clermont, FL 34711",
+      "category": "Holiday",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "Free (per local news)",
+      "is_free": true,
+      "source_name": "South Lake Tablet",
+      "source_url": "https://sltablet.com/2026/12/01/lights-magic-and-a-little-florida-snow-are-coming-to-the-citrus-tower/",
+      "description": "Holiday lights and a dose of Florida \"snow\" at the Citrus Tower, with shows nightly at 7 and 8 p.m. through Dec. 31. A weekend holiday market (5 to 10 p.m.) is also reported.",
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-13-hope-of-christmas-cantata-clermont",
+      "title": "\"Hope of Christmas\" Cantata",
+      "start": "2026-12-13T10:00:00-05:00",
+      "town": "Clermont",
+      "region": "South Lake",
+      "venue_name": "South Lake Presbyterian Church",
+      "address": "131 Chestnut St, Clermont, FL 34711",
+      "category": "Music",
+      "price": "Free",
+      "is_free": true,
+      "source_name": "South Lake Tablet",
+      "source_url": "https://sltablet.com/2026/11/30/south-lake-presbyterian-church-invites-community-to-hope-of-christmas-cantata-and-worship-service/",
+      "description": "The church choir's yearly Christmas cantata during Sunday service, followed by a free community lunch.",
+      "all_day": false,
+      "tags": [],
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-08-rhinestone-cowgirls-garden-theatre",
+      "title": "Rhinestone Cowgirls in Concert",
+      "start": "2026-12-08T19:00:00-05:00",
+      "end": "2026-12-08T21:30:00-05:00",
+      "town": "Winter Garden",
+      "region": "West Orange",
+      "venue_name": "Garden Theatre",
+      "venue_slug": "garden-theatre",
+      "address": "160 W Plant St, Winter Garden, FL 34787",
+      "category": "Music",
+      "price": "See event page",
+      "is_free": false,
+      "source_name": "City of Winter Garden",
+      "source_url": "https://wgfl.gov/Calendar.aspx?EID=3882",
+      "description": "A tribute to country's great women singers, from Patsy Cline and Dolly Parton to Reba and Shania, in the Garden Theatre's concert series.",
+      "all_day": false,
+      "tags": [],
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-10-winter-garden-city-commission",
+      "title": "Winter Garden City Commission Meeting",
+      "start": "2026-12-10T18:30:00-05:00",
+      "town": "Winter Garden",
+      "region": "West Orange",
+      "venue_name": "Winter Garden City Hall",
+      "venue_slug": "winter-garden-city-hall",
+      "address": "300 W Plant St, Winter Garden, FL 34787",
+      "category": "Civic",
+      "price": "Free",
+      "is_free": true,
+      "source_name": "City of Winter Garden",
+      "source_url": "https://wgfl.gov/329/City-Commission",
+      "description": "The regular City Commission meeting in the City Hall chambers. Agendas are posted ahead of time.",
+      "all_day": false,
+      "tags": [],
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-ocoee-cookies-cocoa-santa",
+      "title": "Cookies & Cocoa with Santa",
+      "start": "2026-12-04T18:00:00-05:00",
+      "end": "2026-12-04T20:00:00-05:00",
+      "town": "Ocoee",
+      "region": "West Orange",
+      "venue_name": "Withers-Maguire House",
+      "venue_slug": "withers-maguire-house",
+      "category": "Family & Kids",
+      "tags": [
+        "kids"
+      ],
+      "price": "See event page (registration required)",
+      "is_free": false,
+      "source_name": "City of Ocoee",
+      "source_url": "https://www.ocoee.org/185/Special-Events",
+      "description": "Kids visit Santa at the historic Withers-Maguire House for photos, cookies and hot cocoa. Space is limited, so register through Ocoee Parks & Rec.",
+      "all_day": false,
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-11-ocoee-cookies-cocoa-santa",
+      "title": "Cookies & Cocoa with Santa",
+      "start": "2026-12-11T18:00:00-05:00",
+      "end": "2026-12-11T20:00:00-05:00",
+      "town": "Ocoee",
+      "region": "West Orange",
+      "venue_name": "Withers-Maguire House",
+      "venue_slug": "withers-maguire-house",
+      "category": "Family & Kids",
+      "tags": [
+        "kids"
+      ],
+      "price": "See event page (registration required)",
+      "is_free": false,
+      "source_name": "City of Ocoee",
+      "source_url": "https://www.ocoee.org/185/Special-Events",
+      "description": "Kids visit Santa at the historic Withers-Maguire House for photos, cookies and hot cocoa. Space is limited, so register through Ocoee Parks & Rec.",
+      "all_day": false,
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-05-hsb-holiday-market-horizon-west",
+      "title": "Home State Brewing Annual Holiday Market",
+      "start": "2026-12-05T13:00:00-05:00",
+      "end": "2026-12-05T17:00:00-05:00",
+      "town": "Horizon West",
+      "region": "West Orange",
+      "venue_name": "Home State Brewing Co.",
+      "venue_slug": "home-state-brewing",
+      "address": "16016 New Independence Pkwy, Winter Garden, FL 34787",
+      "category": "Festivals & Markets",
+      "price": "See event page",
+      "is_free": false,
+      "source_name": "Home State Brewing Co.",
+      "source_url": "https://www.homestatebrew.com/events",
+      "description": "Twenty-plus local vendors, live music and gift wrapping at the Hamlin brewery's yearly holiday market. Ugly sweaters welcome.",
+      "all_day": false,
+      "tags": [],
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-12-vinyl-brews-horizon-west",
+      "title": "Vinyl & Brews",
+      "start": "2026-12-12T12:00:00-05:00",
+      "end": "2026-12-12T18:00:00-05:00",
+      "town": "Horizon West",
+      "region": "West Orange",
+      "venue_name": "Home State Brewing Co.",
+      "venue_slug": "home-state-brewing",
+      "address": "16016 New Independence Pkwy, Winter Garden, FL 34787",
+      "category": "Music",
+      "price": "See event page",
+      "is_free": false,
+      "source_name": "Home State Brewing Co.",
+      "source_url": "https://www.homestatebrew.com/events",
+      "description": "Dig through crates of records with a pint in hand at Home State Brewing.",
+      "all_day": false,
+      "tags": [],
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-06-merry-market-windermere",
+      "title": "Merry Market with Santa Photos",
+      "start": "2026-12-06T14:00:00-05:00",
+      "end": "2026-12-06T17:00:00-05:00",
+      "town": "Windermere",
+      "region": "West Orange",
+      "venue_name": "Gazebo Park (Lakes of Windermere)",
+      "address": "6953 Nobleton Dr, Windermere, FL 34786",
+      "category": "Holiday",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "See event page",
+      "is_free": false,
+      "source_name": "Eventbrite (The MelaDen)",
+      "source_url": "https://www.eventbrite.com/e/merry-market-tickets-2003209372157",
+      "description": "A neighborhood holiday market with Santa photos, treats and kids' activities; registered guests get a goodie bag. Listed only on Eventbrite by a private organizer.",
+      "all_day": false,
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-08-town-council-windermere",
+      "title": "Windermere Town Council Meeting",
+      "start": "2026-12-08T18:00:00-05:00",
+      "town": "Windermere",
+      "region": "West Orange",
+      "venue_name": "Windermere Town Hall",
+      "venue_slug": "windermere-town-hall",
+      "address": "520 Main St, Windermere, FL 34786",
+      "category": "Civic",
+      "price": "Free",
+      "is_free": true,
+      "source_name": "Town of Windermere",
+      "source_url": "https://town.windermere.fl.us/event/town-council-meeting-7/2026-12-08",
+      "description": "The Town Council's regular monthly meeting at Town Hall; residents welcome.",
+      "all_day": false,
+      "tags": [],
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-12-amaryllis-festival-gotha",
+      "title": "Holiday Amaryllis Festival at Nehrling Gardens",
+      "start": "2026-12-12T09:00:00-05:00",
+      "end": "2026-12-12T15:00:00-05:00",
+      "town": "Gotha",
+      "region": "West Orange",
+      "venue_name": "Historic Nehrling Gardens",
+      "venue_slug": "nehrling-gardens",
+      "address": "2267 Hempel Ave, Gotha, FL 34734",
+      "category": "Holiday",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "See event page",
+      "is_free": false,
+      "source_name": "ClickOrlando (gardens site not yet updated for 2026)",
+      "source_url": "https://www.clickorlando.com/news/local/2026/11/13/where-to-find-holiday-events-in-orange-county/",
+      "description": "Gotha's historic garden hosts its yearly holiday festival with a market, amaryllis bulbs, storytimes and Santa. The 2026 date comes from local news; the gardens' own page still shows last year.",
+      "all_day": false,
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-orlando-ballet-nutcracker",
+      "title": "Orlando Ballet's The Nutcracker",
+      "start": "2026-12-04T00:00:00-05:00",
+      "end": "2026-12-28T00:00:00-05:00",
+      "all_day": true,
+      "town": "Orlando",
+      "region": "Orlando",
+      "venue_name": "Steinmetz Hall, Dr. Phillips Center",
+      "venue_slug": "dr-phillips-center",
+      "address": "445 S Magnolia Ave, Orlando, FL 32801",
+      "category": "Arts & Theater",
+      "tags": [
+        "kids"
+      ],
+      "price": "See event page",
+      "is_free": false,
+      "source_name": "Dr. Phillips Center",
+      "source_url": "https://www.drphillipscenter.org/events/tickets/2026/the-nutcracker/",
+      "description": "Orlando Ballet's holiday classic in Steinmetz Hall. This window: Dec. 4–5 at 7 p.m., Dec. 6 at 2, Dec. 11 at 7, Dec. 12 at 2 and 7, and Dec. 13 at 2; more shows through Dec. 27.",
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-frontyard-holiday-festival-dr-phillips-center",
+      "title": "Frontyard Holiday Festival",
+      "start": "2026-11-27T00:00:00-05:00",
+      "end": "2027-01-01T00:00:00-05:00",
+      "all_day": true,
+      "town": "Orlando",
+      "region": "Orlando",
+      "venue_name": "Dr. Phillips Center Frontyard",
+      "venue_slug": "dr-phillips-center",
+      "address": "445 S Magnolia Ave, Orlando, FL 32801",
+      "category": "Holiday",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "Free",
+      "is_free": true,
+      "source_name": "Dr. Phillips Center",
+      "source_url": "https://www.drphillipscenter.org/frontyard-holiday-fest-returns-2026-7kc8",
+      "description": "Free fire pits, nightly snowfall, light displays and local performers on the arts center's lawn. Sunday movies include Elf (Dec. 6, 7:45 p.m.) and Rudolph (Dec. 13, 6:30 p.m.).",
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-dazzling-nights-leu-gardens",
+      "title": "Dazzling Nights at Leu Gardens",
+      "start": "2026-11-20T00:00:00-05:00",
+      "end": "2027-01-04T00:00:00-05:00",
+      "all_day": true,
+      "town": "Orlando",
+      "region": "Orlando",
+      "venue_name": "Harry P. Leu Gardens",
+      "venue_slug": "leu-gardens",
+      "address": "1920 N Forest Ave, Orlando, FL 32803",
+      "category": "Holiday",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "Adults $35–$56, kids $33–$53 (plus tax)",
+      "is_free": false,
+      "source_name": "Harry P. Leu Gardens",
+      "source_url": "https://www.leugardens.org/Events/Calendar-of-Events/Dazzling-Nights",
+      "description": "A nighttime walk through Leu Gardens lit up for the holidays, 5:30 to 11 p.m. nightly through Jan. 3. Buy timed tickets ahead.",
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-05-holiday-movie-grinch-lake-eola",
+      "title": "Holiday Movie at Lake Eola: How the Grinch Stole Christmas",
+      "start": "2026-12-05T19:00:00-05:00",
+      "town": "Orlando",
+      "region": "Orlando",
+      "venue_name": "Lake Eola Park (East Lawn)",
+      "venue_slug": "lake-eola-park",
+      "address": "512 E Washington St, Orlando, FL 32801",
+      "category": "Holiday",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "Free",
+      "is_free": true,
+      "source_name": "Downtown Orlando",
+      "source_url": "https://downtownorlando.com/holidays",
+      "description": "Bring a blanket for a free lawn screening of the Grinch on the first night of Lake Eola's snowfall weekends.",
+      "all_day": false,
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-12-holiday-movie-elf-lake-eola",
+      "title": "Holiday Movie at Lake Eola: Elf",
+      "start": "2026-12-12T19:00:00-05:00",
+      "town": "Orlando",
+      "region": "Orlando",
+      "venue_name": "Lake Eola Park (East Lawn)",
+      "venue_slug": "lake-eola-park",
+      "address": "512 E Washington St, Orlando, FL 32801",
+      "category": "Holiday",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "Free",
+      "is_free": true,
+      "source_name": "Downtown Orlando",
+      "source_url": "https://downtownorlando.com/holidays",
+      "description": "A free outdoor screening of Elf on Lake Eola's East Lawn. Chairs and blankets welcome.",
+      "all_day": false,
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-12-violectric-holiday-show-lake-eola",
+      "title": "Violectric Holiday Show",
+      "start": "2026-12-12T19:00:00-05:00",
+      "town": "Orlando",
+      "region": "Orlando",
+      "venue_name": "Walt Disney Amphitheater, Lake Eola Park",
+      "venue_slug": "lake-eola-park",
+      "address": "195 N Rosalind Ave, Orlando, FL 32801",
+      "category": "Music",
+      "tags": [
+        "outdoor"
+      ],
+      "price": "Free",
+      "is_free": true,
+      "source_name": "Downtown Orlando",
+      "source_url": "https://downtownorlando.com/holidays",
+      "description": "Electric strings take on holiday tunes at the Lake Eola amphitheater, part of the free DTOLive! series.",
+      "all_day": false,
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-12-13-sensory-night-lake-eola",
+      "title": "Holiday Sensory Night at Lake Eola",
+      "start": "2026-12-13T17:30:00-05:00",
+      "end": "2026-12-13T21:30:00-05:00",
+      "town": "Orlando",
+      "region": "Orlando",
+      "venue_name": "Lake Eola Park",
+      "venue_slug": "lake-eola-park",
+      "address": "195 N Rosalind Ave, Orlando, FL 32801",
+      "category": "Holiday",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "Free",
+      "is_free": true,
+      "source_name": "Downtown Orlando",
+      "source_url": "https://downtownorlando.com/holidays",
+      "description": "A calmer evening at Lake Eola's holiday displays, designed for kids and adults with sensory sensitivities.",
+      "all_day": false,
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-dinos-in-lights-orlando-science-center",
+      "title": "Dinos In Lights Holiday Show",
+      "start": "2026-12-03T00:00:00-05:00",
+      "end": "2026-12-14T00:00:00-05:00",
+      "all_day": true,
+      "town": "Orlando",
+      "region": "Orlando",
+      "venue_name": "Orlando Science Center",
+      "venue_slug": "orlando-science-center",
+      "category": "Family & Kids",
+      "tags": [
+        "kids"
+      ],
+      "price": "See event page",
+      "is_free": false,
+      "source_name": "Orlando Science Center",
+      "source_url": "https://www.osc.org/calendar/category/special-events/",
+      "description": "A short holiday light show in the Science Center's dinosaur hall, every 30 minutes from 11 a.m. to 3:30 p.m. on most days (none listed Dec. 9).",
+      "featured": false,
+      "last_verified": "2026-12-03"
+    },
+    {
+      "id": "2026-holidays-at-disney-springs",
+      "title": "Holidays at Disney Springs & Christmas Tree Stroll",
+      "start": "2026-11-13T00:00:00-05:00",
+      "end": "2027-01-07T00:00:00-05:00",
+      "all_day": true,
+      "town": "Lake Buena Vista",
+      "region": "Orlando",
+      "venue_name": "Disney Springs",
+      "venue_slug": "disney-springs",
+      "address": "Disney Springs, Lake Buena Vista, FL 32830",
+      "category": "Theme Parks",
+      "tags": [
+        "kids"
+      ],
+      "price": "Free admission; food and shopping extra",
+      "is_free": true,
+      "source_name": "MickeyVisit (official Disney Springs page would not load)",
+      "source_url": "https://mickeyvisit.com/?p=124858",
+      "description": "Stroll past about 20 themed Christmas trees, catch evening snowfall in Town Center and roaming holiday performers. Santa hands out free cookies and milk through Dec. 24 (virtual queue in the My Disney Experience app).",
+      "featured": false,
+      "last_verified": "2026-12-03"
     }
   ]
 }
