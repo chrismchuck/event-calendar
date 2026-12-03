@@ -49,6 +49,7 @@ Open these files in any plain-text editor (TextEdit on Mac: Format → Make Plai
 - `mailchimp_form_action` (see "Getting your Mailchimp link" below) **or** `mailchimp_signup_url`. You only need one.
 - `picks_title` (optional): heading for the weekend picks; defaults to "<first name>'s Picks" from `agent_name`; set to "Chris' Picks".
 - `events_per_day` (optional, default 4): how many events each day shows on the Events tab before a "Show more" button. Searching shows everything.
+- `newsletter_name` (optional): shown in script lettering inside the newsletter box (currently "The Inner Circle").
 - `signup_heading` and `signup_subtext`: the wording on the email signup box (defaults: "Get my monthly newsletter" / "Once a month, straight to your inbox. Unsubscribe any time.").
 - `footer`: your market center name, office address and phone, and license number if your broker requires it. **Have Murray or your broker confirm the wording.** For the Equal Housing logo, upload an image to `img/` and put its path in `equal_housing_logo`.
 

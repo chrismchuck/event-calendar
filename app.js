@@ -352,7 +352,10 @@
     }
     var head = isPH(c.signup_heading) ? 'Get my monthly newsletter' : c.signup_heading;
     var sub = isPH(c.signup_subtext) ? 'Once a month, straight to your inbox. Unsubscribe any time.' : c.signup_subtext;
-    return '<section class="signup" aria-labelledby="signup-h"><h2 id="signup-h">' + esc(head) + '</h2>' +
+    var brand = isPH(c.newsletter_name) ? '' : (c.newsletter_name || '');
+    if (brand) body = '<div class="signup-row">' + body + '<span class="signup-brand" aria-hidden="true">' + esc(brand) + '</span></div>';
+    return '<section class="signup' + (brand ? ' has-brand' : '') + '" aria-labelledby="signup-h">' +
+      '<h2 id="signup-h">' + esc(head) + (brand ? '<span class="visually-hidden">: ' + esc(brand) + '</span>' : '') + '</h2>' +
       '<p class="muted small">' + esc(sub) + '</p>' + body + '</section>';
   }
 
