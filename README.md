@@ -114,11 +114,15 @@ and the site will say "No events yet, check back Thursday."
 
 Everything uses relative paths, so the site works the same at the github.io address and on your domain.
 
-## Optional: free analytics (GoatCounter)
+## Analytics (GoatCounter) — ON
 
-1. Sign up free at **goatcounter.com** and pick a code, e.g. `chrisguide`.
-2. In `config.json`: set `"goatcounter_code": "chrisguide"` and `"live_hostnames": ["yourname.github.io"]` (add your custom domain too if you have one, e.g. `["events.yourdomain.com", "yourname.github.io"]`).
-3. Analytics only load on those addresses, never while testing. They count page views plus taps on Add to Calendar, Call, Text, Map, Source, email signup, saves to Plans, shares and installs.
+- **Dashboard:** https://chrischuck.goatcounter.com (account owner: Chris; sign-in email is his Gmail). Free, cookie-free, no consent banner needed.
+- **Config:** `config.json` → `analytics.goatcounter_code` = `chrischuck`, `analytics.live_hostnames` = `["chrismchuck.github.io"]`. Counting only runs on those hostnames, never on local previews. If a custom domain is added later, add it to `live_hostnames`.
+- **What is counted:** page views (each tab/route, e.g. `/#events`, `/#disney` for the Parks tab, `/#more`) plus these named taps, which show up as their own "pages" in the dashboard:
+  - Lead actions: `call`, `text`, `submit-email` (email button), `contact-open` (opened the Call/Text sheet), `signup` / `email-signup` (newsletter button)
+  - Engagement: `add-to-calendar-ics`, `add-to-calendar-google`, `map`, `source` (event's official page), `save-plan`, `share`, `podcast`
+  - Install: `install-button` (tapped "Add to your phone"), `install` (actually installed)
+- **Weekly check (for the manager bot):** each week, report total visits, the top 5 pages/tabs, top referrers, and the counts for the lead actions and installs, compared with the previous week. Flag a sudden drop to zero (usually means the script or config broke). Don't change analytics settings without Chris's OK.
 
 ## The Thursday update
 
