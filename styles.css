@@ -292,14 +292,34 @@ main { max-width: 860px; margin: 0 auto; padding: 12px 14px 20px; outline: none;
 /* ---------- Agent cards ---------- */
 .talk {
   display: flex; gap: 12px; align-items: center;
-  background: var(--surface); border: 1px dashed var(--brand); border-radius: var(--radius);
-  padding: 12px 13px; margin: 14px 0;
+  border-radius: var(--radius); padding: 14px 15px; margin: 16px 0;
+}
+/* Call-to-action boxes (talk + newsletter): frosted white so they stand apart from event cards */
+.talk, .signup {
+  position: relative;
+  background: linear-gradient(135deg, rgba(255,255,255,.96), rgba(214,241,239,.92));
+  border: 2px solid var(--brand);
+  box-shadow: 0 6px 20px rgba(10,110,120,.14);
+}
+:root[data-theme="dark"] .talk, :root[data-theme="dark"] .signup {
+  background: linear-gradient(135deg, rgba(255,255,255,.16), rgba(255,255,255,.07));
+  border: 1.5px solid rgba(255,255,255,.42);
+  box-shadow: 0 0 0 1px rgba(79,216,207,.18), 0 10px 28px rgba(0,0,0,.35);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .talk, :root:not([data-theme="light"]) .signup {
+    background: linear-gradient(135deg, rgba(255,255,255,.16), rgba(255,255,255,.07));
+    border: 1.5px solid rgba(255,255,255,.42);
+    box-shadow: 0 0 0 1px rgba(79,216,207,.18), 0 10px 28px rgba(0,0,0,.35);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  }
 }
 .talk img { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; flex: none; background: var(--brand-soft); }
 .talk h3 { margin: 0 0 2px; }
 .talk p { margin: 0 0 6px; font-size: .9rem; color: var(--muted); }
 .talk .actions { margin-top: 4px; }
-.signup { background: var(--brand-soft); border-radius: var(--radius); padding: 14px; margin: 16px 0; }
+.signup { border-radius: var(--radius); padding: 16px; margin: 18px 0; }
 .signup h2 { margin-bottom: 4px; }
 .signup form { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
 .signup input[type="email"] {

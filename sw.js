@@ -3,7 +3,7 @@
      Thursday update shows right away; falls back to the last copy offline.
    - Everything else on this site: cache first, refreshed in the background.
    Bump CACHE_VERSION only when you change HTML/CSS/JS/icons (not for data). */
-var CACHE_VERSION = 'v21';
+var CACHE_VERSION = 'v22';
 var CACHE = 'guide-' + CACHE_VERSION;
 var SHELL = [
   './',
