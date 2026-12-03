@@ -488,10 +488,13 @@
     // Long-running items (festivals, seasonal events) go last on Events so
     // they don't push this week's dated events down; first on Disney/Plans.
     if (opts.ongoingFirst) ongoingBlock();
-    days.sort().forEach(function (k) {
+    var signupDone = !opts.signupAfterDays;
+    days.sort().forEach(function (k, i) {
+      if (!signupDone && i === opts.signupAfterDays) { html += signupHTML(); signupDone = true; }
       html += '<div class="day-head"><h2>' + esc(fmtDayLong(k)) + '</h2><span class="wx" data-wx="' + k + '">' + esc(wxText(k)) + '</span></div>';
       pushGroup(byDay[k], k === t ? 'today' : 'on ' + fmtDayShort(k));
     });
+    if (!signupDone && n > 0) html += signupHTML();
     if (!opts.ongoingFirst) ongoingBlock();
     if (talkAt && n < talkAt && n > 0) html += talkCardHTML();
     return html;
@@ -503,14 +506,14 @@
     var html = (noFilters ? tipHTML() : '') + stripHTML() + filterBarHTML('events');
     if (noFilters) html += weekendHTML();
     html += '<div id="results"></div>';
-    html += signupHTML();
+    if (!noFilters) html += signupHTML();
     return { html: html, after: renderEventsResults };
   }
   function renderEventsResults() {
     var list = applyFilters(S.events, S.filters);
     var el = $('#results'); if (!el) return;
     if (!S.events.length) { el.innerHTML = emptyHTML('No events yet, check back Thursday.'); updateSummary(0, 'event'); return; }
-    el.innerHTML = groupedHTML(list, { talkAfter: S.config.lets_talk_after || 8, perDay: S.filters.q ? 0 : (S.config.events_per_day || 4) });
+    el.innerHTML = groupedHTML(list, { talkAfter: S.config.lets_talk_after || 14, signupAfterDays: activeFilterCount(S.filters) === 0 ? 2 : 0, perDay: S.filters.q ? 0 : (S.config.events_per_day || 4) });
     updateSummary(list.length, 'event');
   }
 
