@@ -441,3 +441,17 @@ h1 { color: var(--brand); }
 .chip:not(.q) { color: var(--text); }
 .chip:not(.q) .ico { color: var(--brand); }
 .chip[aria-pressed="true"] .ico { color: inherit; }
+
+/* ---------- Pull to refresh ---------- */
+.ptr {
+  position: fixed; top: calc(env(safe-area-inset-top, 0px) + 8px); left: 50%; z-index: 80;
+  display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px;
+  background: #ffd84a; color: #13262b; font-weight: 700; font-size: .9rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,.25);
+  transform: translate(-50%, -80px); opacity: 0; pointer-events: none;
+}
+.ptr.settling { transition: transform .2s ease, opacity .2s ease; }
+.ptr-icon { display: inline-block; font-size: 1.1rem; line-height: 1; }
+.ptr.loading .ptr-icon { animation: ptr-spin .8s linear infinite; }
+@keyframes ptr-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .ptr.loading .ptr-icon { animation: none; } }

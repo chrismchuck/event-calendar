@@ -1237,6 +1237,46 @@
   }
   function settle(p) { return p.then(function (v) { return { ok: true, v: v }; }, function () { return { ok: false }; }); }
 
+  /* ---------- Pull to refresh (works in Safari and in the home-screen app) ---------- */
+  function setupPullToRefresh() {
+    var el = $('#ptr'); if (!el || !('ontouchstart' in window)) return;
+    var txt = el.querySelector('.ptr-text'), startY = null, startX = 0, dy = 0, busy = false, THRESH = 80;
+    function blocked() { return busy || !$('#install').hidden || document.querySelector('.sheet-backdrop:not([hidden])'); }
+    function paint(d) {
+      var p = Math.min(d / THRESH, 1);
+      el.style.transform = 'translate(-50%,' + (Math.min(d, 120) * 0.6 - 60) + 'px)';
+      el.style.opacity = String(p);
+      el.querySelector('.ptr-icon').style.transform = 'rotate(' + (p * 270) + 'deg)';
+      txt.textContent = d >= THRESH ? 'Release to refresh' : 'Pull to refresh';
+    }
+    function reset() {
+      el.classList.add('settling'); el.style.transform = ''; el.style.opacity = '';
+      setTimeout(function () { el.classList.remove('settling'); }, 220);
+    }
+    document.addEventListener('touchstart', function (e) {
+      if (blocked() || window.scrollY > 0 || e.touches.length !== 1) { startY = null; return; }
+      startY = e.touches[0].clientY; startX = e.touches[0].clientX; dy = 0;
+    }, { passive: true });
+    document.addEventListener('touchmove', function (e) {
+      if (startY === null) return;
+      var t = e.touches[0]; dy = t.clientY - startY;
+      if (Math.abs(t.clientX - startX) > Math.abs(dy) || window.scrollY > 0) { startY = null; dy = 0; reset(); return; }
+      if (dy > 0) paint(dy);
+    }, { passive: true });
+    document.addEventListener('touchend', function () {
+      if (startY === null) return;
+      startY = null;
+      if (dy < THRESH) { reset(); return; }
+      busy = true; track('pull-refresh');
+      el.classList.add('settling', 'loading'); el.style.transform = 'translate(-50%, 0)'; el.style.opacity = '1';
+      txt.textContent = 'Refreshing\u2026'; el.querySelector('.ptr-icon').style.transform = '';
+      var done = function () { location.reload(); };
+      var upd = (navigator.serviceWorker && navigator.serviceWorker.getRegistration) ?
+        navigator.serviceWorker.getRegistration().then(function (r) { return r && r.update(); }).catch(function () {}) : Promise.resolve();
+      Promise.race([upd, new Promise(function (r) { setTimeout(r, 1500); })]).then(function () { setTimeout(done, 250); });
+    }, { passive: true });
+  }
+
   function boot() {
     setTheme(store('theme') || 'auto');
     S.plans = (store('plans') || []).filter(function (x) { return typeof x === 'string'; });
@@ -1279,7 +1319,14 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !$('#contact-sheet').hidden) closeContact(); });
     setupInstall();
 
+    setupPullToRefresh();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+      // When a new version of the site activates, reload once so changes show after a single refresh.
+      var hadController = !!navigator.serviceWorker.controller, reloadedForUpdate = false;
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        if (!hadController || reloadedForUpdate) return;
+        reloadedForUpdate = true; location.reload();
+      });
       window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
     }
   }
