@@ -315,7 +315,9 @@ main { max-width: 860px; margin: 0 auto; padding: 12px 14px 20px; outline: none;
 .site-footer { max-width: 860px; margin: 0 auto; padding: 18px 14px 26px; font-size: .78rem; color: var(--muted); border-top: 1px solid var(--line); }
 .site-footer p { margin: 0 0 .6em; }
 .eho { display: inline-flex; align-items: center; gap: 6px; }
-.eho img { height: 22px; width: auto; }
+.eho img { height: 28px; width: auto; }
+:root[data-theme="dark"] .eho img { filter: invert(1); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .eho img { filter: invert(1); } }
 
 /* ---------- Bottom tabs ---------- */
 .tabs {
