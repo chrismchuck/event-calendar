@@ -455,3 +455,7 @@ h1 { color: var(--brand); }
 .ptr.loading .ptr-icon { animation: ptr-spin .8s linear infinite; }
 @keyframes ptr-spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .ptr.loading .ptr-icon { animation: none; } }
+
+/* ---------- Show more per day ---------- */
+.day-more[hidden] { display: none; }
+.show-more { width: 100%; margin: 2px 0 14px; min-height: 44px; font-weight: 700; color: var(--brand); border: 1.5px dashed var(--brand); background: transparent; }

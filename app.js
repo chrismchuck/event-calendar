@@ -464,22 +464,33 @@
     });
     var html = '', n = 0;
     var talkAt = opts.talkAfter || 0;
+    var perDay = opts.perDay || 0;
     var push = function (ev) {
       html += cardHTML(ev); n++;
       if (talkAt && n === talkAt) html += talkCardHTML();
+    };
+    // Show the first few per day (Chris' Picks first, then by time); the rest sit behind "Show more".
+    var pushGroup = function (evs, label) {
+      if (!perDay || evs.length <= perDay + 1) { evs.forEach(push); return; }
+      evs = evs.slice().sort(function (a, b) { return (b.featured === true) - (a.featured === true) || (!!(a.all_day || a.multi)) - (!!(b.all_day || b.multi)) || a.startMs - b.startMs || a.title.localeCompare(b.title); });
+      evs.slice(0, perDay).forEach(push);
+      var rest = evs.slice(perDay);
+      html += '<div class="day-more" hidden>';
+      rest.forEach(function (ev) { html += cardHTML(ev); });
+      html += '</div><button type="button" class="btn show-more" data-more aria-expanded="false">Show ' + rest.length + ' more' + (label ? ' ' + esc(label) : '') + ' <span aria-hidden="true">\u25be</span></button>';
     };
     var ongoingBlock = function () {
       if (!ongoing.length) return;
       ongoing.sort(function (a, b) { return a.endKey < b.endKey ? -1 : 1; });
       html += '<div class="day-head"><h2>' + esc(opts.ongoingLabel || 'Also running this week') + '</h2></div>';
-      ongoing.forEach(push);
+      pushGroup(ongoing, '');
     };
     // Long-running items (festivals, seasonal events) go last on Events so
     // they don't push this week's dated events down; first on Disney/Plans.
     if (opts.ongoingFirst) ongoingBlock();
     days.sort().forEach(function (k) {
       html += '<div class="day-head"><h2>' + esc(fmtDayLong(k)) + '</h2><span class="wx" data-wx="' + k + '">' + esc(wxText(k)) + '</span></div>';
-      byDay[k].forEach(push);
+      pushGroup(byDay[k], k === t ? 'today' : 'on ' + fmtDayShort(k));
     });
     if (!opts.ongoingFirst) ongoingBlock();
     if (talkAt && n < talkAt && n > 0) html += talkCardHTML();
@@ -499,7 +510,7 @@
     var list = applyFilters(S.events, S.filters);
     var el = $('#results'); if (!el) return;
     if (!S.events.length) { el.innerHTML = emptyHTML('No events yet, check back Thursday.'); updateSummary(0, 'event'); return; }
-    el.innerHTML = groupedHTML(list, { talkAfter: S.config.lets_talk_after || 8 });
+    el.innerHTML = groupedHTML(list, { talkAfter: S.config.lets_talk_after || 8, perDay: S.filters.q ? 0 : (S.config.events_per_day || 4) });
     updateSummary(list.length, 'event');
   }
 
@@ -1276,6 +1287,18 @@
       Promise.race([upd, new Promise(function (r) { setTimeout(r, 1500); })]).then(function () { setTimeout(done, 250); });
     }, { passive: true });
   }
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-more]');
+    if (!b) return;
+    var box = b.previousElementSibling;
+    if (!box || !box.classList.contains('day-more')) return;
+    var open = box.hidden;
+    box.hidden = !open;
+    b.setAttribute('aria-expanded', String(open));
+    if (open) { b.dataset.label = b.innerHTML; b.innerHTML = 'Show less <span aria-hidden="true">\u25b4</span>'; track('show-more'); }
+    else { b.innerHTML = b.dataset.label || 'Show more'; var h = box.previousElementSibling; while (h && !h.classList.contains('day-head')) h = h.previousElementSibling; if (h && h.getBoundingClientRect().top < 0) h.scrollIntoView({ block: 'start' }); }
+  });
 
   function boot() {
     setTheme(store('theme') || 'auto');
