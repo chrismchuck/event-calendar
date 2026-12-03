@@ -31,8 +31,10 @@
     "lng": -81.7729
   },
   "analytics": {
-    "goatcounter_code": "",
-    "live_hostnames": []
+    "goatcounter_code": "chrischuck",
+    "live_hostnames": [
+      "chrismchuck.github.io"
+    ]
   },
   "lets_talk_after": 8,
   "theme_park_links": [
