@@ -458,4 +458,5 @@ h1 { color: var(--brand); }
 
 /* ---------- Show more per day ---------- */
 .day-more[hidden] { display: none; }
-.show-more { width: 100%; margin: 2px 0 14px; min-height: 44px; font-weight: 700; color: var(--brand); border: 1.5px dashed var(--brand); background: transparent; }
+.show-more { display: block; width: auto; margin: -2px auto 16px; min-height: 44px; padding: 8px 12px; font-weight: 700; font-size: .95rem; color: var(--brand); border: 0; background: none; box-shadow: none; }
+.show-more:hover, .show-more:focus-visible { text-decoration: underline; }
