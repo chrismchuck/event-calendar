@@ -109,6 +109,7 @@ Don't use a slug that matches a site page name: `events`, `calendar`, `music`, `
 - Downtown Clermont / Clermont Main Street: https://www.clermontdowntown.com/events
 - Lakeridge Winery & Vineyards: https://www.lakeridgewinery.com/Events/
 - Clermont Performing Arts Center: https://clermontperformingarts.com/
+- Clermont Arts & Recreation Center ("The ARC", 3700 S Hwy 27, same building as the Performing Arts Center): programs and community events at https://www.clermontfl.gov/ARC and the city calendar; LSSC theatre at the ARC: https://www.lssc.edu/venue/off-campus-the-clermont-arts-recreation-center. Add public shows, concerts and one-off community events; skip routine classes, camps and open-gym sessions.
 - Suncreek Brewery: https://www.suncreekbrewery.com/
 - 790 West: https://790west.com/
 - Lake Louisa State Park: https://www.floridastateparks.org/parks-and-trails/lake-louisa-state-park (bot check)
@@ -123,6 +124,7 @@ Don't use a slug that matches a site page name: `events`, `calendar`, `music`, `
 - Oakland calendar: https://oaklandfl.gov/calendar.aspx?view=list · community events: https://www.oaklandfl.gov/999/Community-Events
 - Windermere events: https://www.town.windermere.fl.us/events (bot check; confirm in a browser)
 - Hamlin Town Center: https://hamlinfl.com/events/
+- Pilar's Martini & Loft (jazz club and music venue, 146 W Plant St, Winter Garden; pronounced "PEE-lars"): check its website/social pages and the United Arts calendar listing https://calendar.unitedartscfl.org/organization/pilars-martini/ for live jazz, ticketed concerts and recurring music nights (recurring nights go in weeklies.json, category Nightlife or Music).
 - Orange County Library System (West Oaks, Windermere, Horizon West branches): https://ocls.org/calendar/
 - Gotha: no official calendar; https://www.mygotha.org/ for occasional dated events
 
