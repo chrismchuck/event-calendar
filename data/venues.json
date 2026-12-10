@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T06:44:47-05:00",
+  "generated": "2026-12-10T07:16:55-05:00",
   "venues": [
     {
       "slug": "clermont-city-hall",
@@ -411,6 +411,41 @@
       "address": "Disney Springs, Lake Buena Vista, FL 32830",
       "website": "https://www.disneysprings.com/",
       "type": "theme-park"
+    },
+    {
+      "slug": "lake-hiawatha-preserve",
+      "name": "Lake Hiawatha Preserve",
+      "town": "Clermont",
+      "region": "South Lake",
+      "address": "450 N Lake Minneola Shores, Clermont, FL 34711",
+      "type": "park"
+    },
+    {
+      "slug": "fun-spot-orlando",
+      "name": "Fun Spot America Orlando",
+      "town": "Orlando",
+      "region": "Orlando",
+      "address": "5700 Fun Spot Way, Orlando, FL 32819",
+      "website": "https://fun-spot.com/",
+      "type": "theme-park"
+    },
+    {
+      "slug": "fun-spot-kissimmee",
+      "name": "Fun Spot America Kissimmee",
+      "town": "Kissimmee",
+      "region": "Orlando",
+      "address": "2850 Florida Plaza Blvd, Kissimmee, FL 34746",
+      "website": "https://fun-spot.com/",
+      "type": "theme-park"
+    },
+    {
+      "slug": "winter-garden-centennial-plaza",
+      "name": "Centennial Plaza Gazebo",
+      "town": "Winter Garden",
+      "region": "West Orange",
+      "address": "Downtown Winter Garden, Winter Garden, FL 34787",
+      "type": "park",
+      "notes": "Gazebo on Plant Street next to City Hall; Fridays on the Plaza and holiday music nights."
     }
   ]
 }
