@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T21:40:00-05:00",
+  "generated": "2026-12-24T08:15:00-05:00",
   "weeklies": [
     {
       "id": "downtown-clermont-farmers-market-sun",
@@ -35,7 +35,7 @@
       "source_url": "https://wgfl.gov/322/Farmers-Market",
       "active": true,
       "notes": "Year-round Saturday market at the Downtown Pavilion.",
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-24"
     },
     {
       "id": "home-state-brewing-trivia-wed",
@@ -142,7 +142,7 @@
       "source_url": "https://sltablet.com/events/",
       "active": true,
       "notes": "Free timed 5K every Saturday at 7:30 a.m.; walkers welcome. End time is approximate.",
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-24"
     }
   ]
 }

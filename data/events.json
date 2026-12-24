@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-23T21:40:00-05:00",
+  "generated": "2026-12-24T08:15:00-05:00",
   "range_start": "2026-12-24",
   "range_end": "2027-01-03",
-  "weekend_note": "Holiday week, light schedule. Downtown Winter Garden's light show has its last two nights Saturday and Sunday, and Clermont's Enchanted Forest of Trees is up through New Year's weekend. Thursday is New Year's Eve: LEGOLAND's kids' fireworks go at 7 p.m., Sunset Walk has a noon countdown for little ones, and Fun Spot Orlando is free to walk in with fireworks before midnight.",
-  "local_tip": "This weekend is your last chance for downtown Winter Garden's light show: it runs 6 to 9 p.m. at City Hall on Saturday and Sunday, then it's done for the year. The Saturday farmers market at the Downtown Pavilion runs 8 a.m. to 1 p.m. if you'd rather see downtown by daylight first.",
+  "weekend_note": "It's the final weekend for downtown Winter Garden's light show (Saturday and Sunday, 6 to 9 p.m.), and Lakeridge Winery has free live music Saturday. Downtown Orlando wraps the Nutcracker Sunday, Straight No Chaser plays the Dr. Phillips Center Sunday night, and Thursday's New Year's Eve has early countdowns for kids at LEGOLAND and Sunset Walk.",
+  "local_tip": "Make Saturday a Winter Garden day: the farmers market at the Downtown Pavilion runs 8 a.m. to 1 p.m., and the light show plays on City Hall from 6 to 9 p.m. Saturday and Sunday are its last two nights of the season, so this is the weekend to catch it.",
   "events": [
     {
       "id": "2026-seaworld-christmas-celebration",
@@ -115,7 +115,7 @@
       "source_name": "Universal Orlando",
       "source_url": "https://www.universalorlando.com/web/en/us/things-to-do/events/holidays-at-universal",
       "featured": false,
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-24"
     },
     {
       "id": "2026-dazzling-nights-leu-gardens",
@@ -163,7 +163,7 @@
       "source_name": "City of Clermont",
       "source_url": "https://www.clermontfl.gov/444/Enchanted-Forest-of-Trees",
       "featured": true,
-      "last_verified": "2026-12-03"
+      "last_verified": "2026-12-24"
     },
     {
       "id": "2026-legoland-christmas-bricktacular",
@@ -301,11 +301,11 @@
       ],
       "price": "Free",
       "is_free": true,
-      "description": "South Main Street between Plant and Joiner is dressed up with decorated trees, overhead market lights and photo spots, and the shops and restaurants stay festive. Runs through Jan. 3.",
+      "description": "South Main Street between Plant and Joiner is closed to cars and dressed up with decorated trees, overhead lights and photo spots; shop hours vary. Runs through Jan. 3 (the city's event page says it started Dec. 1, its holiday schedule says Dec. 3).",
       "source_name": "City of Winter Garden",
-      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/916/Main-Street-Holiday-Stroll-2026",
       "featured": false,
-      "last_verified": "2026-12-10"
+      "last_verified": "2026-12-24"
     },
     {
       "id": "2026-winter-garden-light-show",
@@ -327,9 +327,9 @@
       "is_free": true,
       "description": "A 25-minute animated show projected onto City Hall and set to holiday music, looping 6 to 9 p.m. on select nights: Dec. 4–6, 11–13, 18–20 and 26–27. Street performers work the downtown crowd on most of those nights.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/915/A-Merry-Winter-Garden-Light-Show-2026",
       "featured": true,
-      "last_verified": "2026-12-23"
+      "last_verified": "2026-12-24"
     },
     {
       "id": "2026-orlando-ballet-nutcracker",
@@ -349,10 +349,10 @@
       "price": "See event page",
       "is_free": false,
       "source_name": "Dr. Phillips Center",
-      "source_url": "https://www.drphillipscenter.org/events/tickets/2026/the-nutcracker/",
-      "description": "Orlando Ballet's holiday classic in Steinmetz Hall. This window: Dec. 4–5 at 7 p.m., Dec. 6 at 2, Dec. 11 at 7, Dec. 12 at 2 and 7, and Dec. 13 at 2; more shows through Dec. 27.",
+      "source_url": "https://orlandoballet.org/series/the-nutcracker/",
+      "description": "Orlando Ballet's holiday classic in Steinmetz Hall, about two hours with one intermission. Final shows: Dec. 24 at 1 p.m., Dec. 26 at 2 and 7 p.m., and Dec. 27 at 2 p.m.",
       "featured": false,
-      "last_verified": "2026-12-03"
+      "last_verified": "2026-12-24"
     },
     {
       "id": "2026-eola-wonderland-tree-show",
@@ -397,9 +397,95 @@
       "is_free": false,
       "description": "Twenty-minute carriage rides through downtown's lights, leaving every 20 minutes from 5:30 to 8:30 p.m. Remaining nights: Dec. 24, 28, 29 and 30. Board at W. Highland Ave. and Tremaine St.; reservations and a fee through SOUL Haven Ranch.",
       "source_name": "City of Winter Garden",
-      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
+      "source_url": "https://wgfl.gov/927/Horse-Drawn-Holiday-Carriage-Tours-2026-",
       "featured": false,
-      "last_verified": "2026-12-23"
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "2026-groveland-holiday-windows-of-giving",
+      "title": "Holiday Windows of Giving",
+      "start": "2026-12-15T00:00:00-05:00",
+      "end": "2027-01-07T00:00:00-05:00",
+      "all_day": true,
+      "town": "Groveland",
+      "region": "South Lake",
+      "venue_name": "Groveland City Annex",
+      "venue_slug": "groveland-city-annex",
+      "address": "146 W Broad St, Groveland, FL 34736",
+      "category": "Holiday",
+      "tags": [
+        "kids"
+      ],
+      "price": "Not listed",
+      "is_free": false,
+      "description": "More than nine decorated trees and window displays, each spotlighting a local nonprofit, put up by the Friends of the Marion Baysinger Memorial Library. Up through Jan. 6; viewing hours weren't listed.",
+      "source_name": "South Lake Tablet",
+      "source_url": "https://sltablet.com/events/",
+      "last_verified": "2026-12-24"
+    },
+    {
+      "id": "2026-12-26-lakeridge-weekends-at-the-winery",
+      "title": "Weekends at the Winery: Live Music with Maria Salerno",
+      "start": "2026-12-26T11:00:00-05:00",
+      "end": "2026-12-26T15:00:00-05:00",
+      "all_day": false,
+      "town": "Clermont",
+      "region": "South Lake",
+      "venue_name": "Lakeridge Winery & Vineyards",
+      "venue_slug": "lakeridge-winery",
+      "address": "19239 US Hwy 27 N, Clermont, FL 34715",
+      "category": "Music",
+      "tags": [
+        "outdoor"
+      ],
+      "price": "Free admission; wine tasting $5",
+      "is_free": true,
+      "description": "Live music on the Saturday after Christmas, alongside the winery's Saturday farmers market (9 a.m. to 3 p.m.). Free winery tours and tastings run 10 a.m. to 4:45 p.m.",
+      "source_name": "Lakeridge Winery",
+      "source_url": "https://www.lakeridgewinery.com/FM/",
+      "last_verified": "2026-12-24",
+      "featured": true
+    },
+    {
+      "id": "2026-12-27-straight-no-chaser-dr-phillips-center",
+      "title": "Straight No Chaser: Making Spirits Bright Tour",
+      "start": "2026-12-27T18:30:00-05:00",
+      "all_day": false,
+      "town": "Orlando",
+      "region": "Orlando",
+      "venue_name": "Walt Disney Theater, Dr. Phillips Center",
+      "venue_slug": "dr-phillips-center",
+      "address": "445 S Magnolia Ave, Orlando, FL 32801",
+      "category": "Music",
+      "tags": [],
+      "price": "See event page (VIP packages extra)",
+      "is_free": false,
+      "description": "The a cappella group brings its holiday show downtown, with the center's youth vocal group The Four Counts opening. Ugly sweaters are encouraged.",
+      "source_name": "Dr. Phillips Center",
+      "source_url": "https://drphillipscenter.org/show/straight-no-chaser-making-spirits-bright-tour-rxd7",
+      "last_verified": "2026-12-24",
+      "featured": true
+    },
+    {
+      "id": "2026-12-29-holiday-flix-grinch-garden-theatre",
+      "title": "$5 Holiday Flix: How the Grinch Stole Christmas",
+      "start": "2026-12-29T10:00:00-05:00",
+      "all_day": false,
+      "town": "Winter Garden",
+      "region": "West Orange",
+      "venue_name": "Garden Theatre",
+      "venue_slug": "garden-theatre",
+      "address": "160 W Plant St, Winter Garden, FL 34787",
+      "category": "Family & Kids",
+      "tags": [
+        "kids"
+      ],
+      "price": "$5 plus fee, online only",
+      "is_free": false,
+      "description": "A morning holiday movie at the historic Garden Theatre for just $5, a good school-break outing. Tickets are sold online only.",
+      "source_name": "City of Winter Garden",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
+      "last_verified": "2026-12-24"
     },
     {
       "all_day": false,
@@ -424,12 +510,31 @@
       "source_url": "https://www.campingworldstadium.com/events/detail/pop-tarts-bowl-2026"
     },
     {
+      "id": "2026-12-29-holiday-flix-kranks-garden-theatre",
+      "title": "$5 Holiday Flix: Christmas with the Kranks",
+      "start": "2026-12-29T19:00:00-05:00",
+      "all_day": false,
+      "town": "Winter Garden",
+      "region": "West Orange",
+      "venue_name": "Garden Theatre",
+      "venue_slug": "garden-theatre",
+      "address": "160 W Plant St, Winter Garden, FL 34787",
+      "category": "Arts & Theater",
+      "tags": [],
+      "price": "$5 plus fee, online only",
+      "is_free": false,
+      "description": "The Garden Theatre's last $5 holiday screening of the season, an evening showing of the Tim Allen comedy. Buy tickets online ahead of time.",
+      "source_name": "City of Winter Garden",
+      "source_url": "https://wgfl.gov/925/Tis-the-Season-2026-Event-Schedule",
+      "last_verified": "2026-12-24"
+    },
+    {
       "all_day": true,
       "tags": [
         "kids"
       ],
       "featured": false,
-      "last_verified": "2026-12-23",
+      "last_verified": "2026-12-24",
       "id": "2026-disney-new-years-eve",
       "title": "New Year's Eve at Walt Disney World",
       "start": "2026-12-30T00:00:00-05:00",
@@ -450,7 +555,7 @@
       "all_day": true,
       "tags": [],
       "featured": false,
-      "last_verified": "2026-12-23",
+      "last_verified": "2026-12-24",
       "id": "2026-12-31-universal-new-years-eve",
       "title": "New Year's Eve at Universal Orlando",
       "start": "2026-12-31T00:00:00-05:00",
@@ -473,7 +578,7 @@
         "kids"
       ],
       "featured": false,
-      "last_verified": "2026-12-23",
+      "last_verified": "2026-12-24",
       "id": "2026-12-31-seaworld-new-years-eve",
       "title": "New Year's Eve Fireworks at SeaWorld",
       "start": "2026-12-31T00:00:00-05:00",
@@ -496,7 +601,7 @@
         "kids"
       ],
       "featured": true,
-      "last_verified": "2026-12-23",
+      "last_verified": "2026-12-24",
       "id": "2026-12-31-legoland-kids-new-years-eve",
       "title": "Kids' New Year's Eve at LEGOLAND",
       "start": "2026-12-31T10:00:00-05:00",
@@ -518,8 +623,8 @@
       "tags": [
         "kids"
       ],
-      "featured": true,
-      "last_verified": "2026-12-23",
+      "featured": false,
+      "last_verified": "2026-12-24",
       "id": "2026-12-31-fun-spot-orlando-new-years-eve",
       "title": "New Year's Eve at Fun Spot Orlando",
       "start": "2026-12-31T10:00:00-05:00",
@@ -563,7 +668,7 @@
       "all_day": false,
       "tags": [],
       "featured": false,
-      "last_verified": "2026-12-23",
+      "last_verified": "2026-12-24",
       "id": "2026-12-31-old-town-fun-spot-kissimmee-nye",
       "title": "New Year's Eve Drone Show at Old Town & Fun Spot Kissimmee",
       "start": "2026-12-31T15:00:00-05:00",
@@ -623,6 +728,28 @@
       "source_url": "https://sunsetwalk.com/events/rocking-new-year"
     },
     {
+      "id": "2027-01-02-lakeridge-winter-music-series",
+      "title": "Winter Music Series at Lakeridge Winery",
+      "start": "2027-01-02T09:00:00-05:00",
+      "end": "2027-01-02T16:00:00-05:00",
+      "all_day": false,
+      "town": "Clermont",
+      "region": "South Lake",
+      "venue_name": "Lakeridge Winery & Vineyards",
+      "venue_slug": "lakeridge-winery",
+      "address": "19239 US Hwy 27 N, Clermont, FL 34715",
+      "category": "Music",
+      "tags": [
+        "outdoor"
+      ],
+      "price": "Free admission; wine tasting $5",
+      "is_free": true,
+      "description": "The winery's January music series opens with 'Beautiful Bobby' Blackmon from 9 a.m. to 12:30 p.m., then the Mike Quick Band from 1 to 4 p.m.",
+      "source_name": "Lakeridge Winery",
+      "source_url": "https://www.lakeridgewinery.com/WMS/",
+      "last_verified": "2026-12-24"
+    },
+    {
       "all_day": false,
       "tags": [
         "sports"
@@ -643,6 +770,29 @@
       "description": "The 81st Citrus Bowl kicks off at noon on ABC, an SEC vs. Big Ten matchup. Capacity is reduced during the stadium renovation.",
       "source_name": "Citrus Bowl",
       "source_url": "https://citrusbowlorlando.com/news/"
+    },
+    {
+      "id": "2027-01-03-horizon-west-cars-and-coffee",
+      "title": "Horizon West Cars & Coffee",
+      "start": "2027-01-03T08:00:00-05:00",
+      "end": "2027-01-03T10:30:00-05:00",
+      "all_day": false,
+      "town": "Horizon West",
+      "region": "West Orange",
+      "venue_name": "Hamlin (lot behind Agave Bandido)",
+      "venue_slug": "agave-bandido-hamlin",
+      "address": "5365 Hamlin Groves Trl, Winter Garden, FL 34787",
+      "category": "Other",
+      "tags": [
+        "kids",
+        "outdoor"
+      ],
+      "price": "Not listed",
+      "is_free": false,
+      "description": "A monthly Sunday-morning meetup for car and truck fans in the Hamlin lot behind Agave Bandido. Details come from an event listing site rather than the organizer, so double-check before you go.",
+      "source_name": "AllEvents",
+      "source_url": "https://allevents.in/winter-garden/horizon-west-cars-and-coffee/200031307152846",
+      "last_verified": "2026-12-24"
     }
   ]
 }

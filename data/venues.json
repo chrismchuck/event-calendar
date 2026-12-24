@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T21:40:00-05:00",
+  "generated": "2026-12-24T08:15:00-05:00",
   "venues": [
     {
       "slug": "clermont-city-hall",
@@ -473,6 +473,14 @@
       "address": "3251 Margaritaville Blvd, Kissimmee, FL 34747",
       "website": "https://sunsetwalk.com/",
       "type": "other"
+    },
+    {
+      "slug": "groveland-city-annex",
+      "name": "Groveland City Annex",
+      "town": "Groveland",
+      "region": "South Lake",
+      "address": "146 W Broad St, Groveland, FL 34736",
+      "type": "civic"
     }
   ]
 }
