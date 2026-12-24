@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T07:16:55-05:00",
+  "generated": "2026-12-23T21:40:00-05:00",
   "venues": [
     {
       "slug": "clermont-city-hall",
@@ -446,6 +446,33 @@
       "address": "Downtown Winter Garden, Winter Garden, FL 34787",
       "type": "park",
       "notes": "Gazebo on Plant Street next to City Hall; Fridays on the Plaza and holiday music nights."
+    },
+    {
+      "slug": "camping-world-stadium",
+      "name": "Camping World Stadium",
+      "town": "Orlando",
+      "region": "Orlando",
+      "address": "1 Citrus Bowl Pl, Orlando, FL 32805",
+      "website": "https://www.campingworldstadium.com/",
+      "type": "other"
+    },
+    {
+      "slug": "icon-park",
+      "name": "ICON Park",
+      "town": "Orlando",
+      "region": "Orlando",
+      "address": "8375 International Dr, Orlando, FL 32819",
+      "website": "https://iconparkorlando.com/",
+      "type": "other"
+    },
+    {
+      "slug": "sunset-walk",
+      "name": "Promenade at Sunset Walk",
+      "town": "Kissimmee",
+      "region": "Orlando",
+      "address": "3251 Margaritaville Blvd, Kissimmee, FL 34747",
+      "website": "https://sunsetwalk.com/",
+      "type": "other"
     }
   ]
 }
